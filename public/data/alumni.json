@@ -1,0 +1,63 @@
+{
+  "stories": [
+    {
+      "name": "Akhil Reddy",
+      "department": "CSE",
+      "company": "Microsoft",
+      "role": "Software Engineer",
+      "highlight": "Converted internship to full-time role after leading a cloud automation project."
+    },
+    {
+      "name": "Sneha Varma",
+      "department": "ECE",
+      "institution": "University of Texas at Dallas",
+      "role": "MS in Electrical Engineering",
+      "highlight": "Secured graduate admission with scholarship support in embedded systems research."
+    },
+    {
+      "name": "Harsha Teja",
+      "department": "AIML",
+      "company": "CampusFlow Labs",
+      "role": "Founder",
+      "highlight": "Built a student logistics startup and scaled it across multiple campuses."
+    }
+  ],
+  "mentors": [
+    {
+      "name": "Keerthi Nandan",
+      "department": "CSE",
+      "focus": "PLACEMENTS",
+      "company": "Amazon",
+      "role": "SDE II",
+      "email": "keerthi.nandan@alumni.cmrcet.ac.in",
+      "contact": "+91 90000 44001"
+    },
+    {
+      "name": "Divya Sree",
+      "department": "ECE",
+      "focus": "HIGHER STUDIES",
+      "company": "TU Munich",
+      "role": "Research Scholar",
+      "email": "divya.sree@alumni.cmrcet.ac.in",
+      "contact": "+91 90000 44002"
+    },
+    {
+      "name": "Rahul Krishna",
+      "department": "AIML",
+      "focus": "STARTUPS",
+      "company": "VisionForge AI",
+      "role": "Co-Founder",
+      "email": "rahul.krishna@alumni.cmrcet.ac.in",
+      "contact": "+91 90000 44003"
+    },
+    {
+      "name": "Mounika Patel",
+      "department": "CSD",
+      "focus": "PLACEMENTS",
+      "company": "Deloitte",
+      "role": "Analyst",
+      "email": "mounika.patel@alumni.cmrcet.ac.in",
+      "contact": "+91 90000 44004"
+    }
+  ]
+}

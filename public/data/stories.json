@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Demo",
+    "cover": "/gallery/main-entrance.jpg",
+    "items": [
+      { "src": "/gallery/main-entrance.jpg", "caption": "Welcome to CMR CET" }
+    ]
+  },
+  {
+    "title": "Main Block",
+    "cover": "/gallery/main-block.jpg",
+    "items": [
+      { "src": "/gallery/main-block.jpg", "caption": "Main Block" },
+      { "src": "/gallery/courtyard-view.jpg", "caption": "Courtyard View" }
+    ]
+  },
+  {
+    "title": "Library",
+    "cover": "/gallery/library-banner.jpg",
+    "items": [
+      { "src": "/gallery/library-banner.jpg", "caption": "Library" },
+      { "src": "/gallery/library-interior.jpg", "caption": "Library Interior" }
+    ]
+  },
+  {
+    "title": "Labs",
+    "cover": "/gallery/computer-lab.jpg",
+    "items": [
+      { "src": "/gallery/computer-lab.jpg", "caption": "Computer Lab" },
+      { "src": "/gallery/lab-session.jpg", "caption": "Lab Session" }
+    ]
+  },
+  {
+    "title": "Auditorium",
+    "cover": "/gallery/auditorium-block.jpg",
+    "items": [
+      { "src": "/gallery/auditorium-block.jpg", "caption": "Auditorium Block" },
+      { "src": "/gallery/auditorium-inside.jpg", "caption": "Auditorium Inside" }
+    ]
+  }
+]

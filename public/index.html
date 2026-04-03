@@ -1,0 +1,1244 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMR College of Engineering & Technology</title>
+    <meta name="description" content="CMR College of Engineering & Technology (CMR CET) virtual campus website with AI assistant for admissions, courses, fees, exams, transport, hostel, and placements." />
+    <meta name="theme-color" content="#2f63ff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta property="og:title" content="CMR CET Virtual Campus" />
+    <meta property="og:description" content="Explore campus, notices, programs, downloads, and chat with the AI assistant." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/favicon.svg" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true">
+      <div id="scrollProgressBar" class="scroll-progress-bar"></div>
+    </div>
+    <div id="offlineBanner" class="offline-banner hidden" role="status" aria-live="polite">
+      <div class="offline-inner">
+        <strong>Server offline</strong>
+        <span>Some features may not work. Please restart the server.</span>
+        <button id="offlineRetryBtn" class="btn-light" type="button">Retry</button>
+      </div>
+    </div>
+    <div id="introSplash" class="intro-splash hidden" aria-hidden="true">
+      <div class="intro-backdrop"></div>
+      <div class="intro-title" id="introTitle" aria-label="CMR TATTVA">
+        <span aria-hidden="true">C</span>
+        <span aria-hidden="true">M</span>
+        <span aria-hidden="true">R</span>
+        <span aria-hidden="true">&nbsp;</span>
+        <span aria-hidden="true">T</span>
+        <span aria-hidden="true">A</span>
+        <span aria-hidden="true">T</span>
+        <span aria-hidden="true">T</span>
+        <span aria-hidden="true">V</span>
+        <span aria-hidden="true">A</span>
+      </div>
+      <div class="intro-skip">
+        <button id="introSkipBtn" type="button" class="btn-light">Skip</button>
+      </div>
+    </div>
+
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <div id="publicPage" class="public-page fade-in">
+      <header class="site-header glass">
+        <div class="container nav-wrap">
+          <div class="brand-wrap">
+            <div class="logo">CMR</div>
+            <div>
+              <h1>CMR College of Engineering</h1>
+              <p>&amp; TECHNOLOGY</p>
+            </div>
+          </div>
+          <nav class="top-nav">
+            <a id="navHome" href="#home">Home</a>
+            <div class="nav-social" id="headerSocial" aria-label="Social links"></div>
+            <button
+              id="openMapBtn"
+              type="button"
+              class="nav-icon"
+              aria-label="Open college location in Google Maps"
+              title="College location"
+              data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw"
+            >
+              <svg
+                class="map-pin"
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M12 22s7-5.1 7-12a7 7 0 1 0-14 0c0 6.9 7 12 7 12z"
+                  fill="currentColor"
+                />
+                <circle cx="12" cy="10" r="2.75" fill="#fff" />
+              </svg>
+            </button>
+            <a id="navWhy" href="#why">Why CMR</a>
+            <a id="navResults" href="#results">Results</a>
+            <a id="navSyllabus" href="#syllabus">Syllabus</a>
+            <a id="navCampusMap" href="#campus-map">Campus Map</a>
+            <a id="navEventsReg" href="#event-access">Event Access</a>
+            <a id="navAdmissions" href="#admissions">Admissions</a>
+            <a id="navContact" href="#contact">Contact</a>
+            <select id="langSelect" class="lang-select" aria-label="Language">
+              <option value="en">EN</option>
+              <option value="te">TE</option>
+            </select>
+            <button id="mobileMenuBtn" class="nav-icon mobile-only" type="button" aria-label="Open menu" title="Menu">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+            <button id="themeToggle" type="button" class="theme-toggle" onclick="window.toggleThemeManual && window.toggleThemeManual()" aria-pressed="false" aria-label="Toggle dark mode">
+              <span class="icon-sun" aria-hidden="true"></span>
+              <span class="icon-moon" aria-hidden="true"></span>
+            </button>
+            <button id="loginBtn" class="btn-outline">Login</button>
+          </nav>
+        </div>
+      </header>
+
+      <div id="mobileMenu" class="mobile-menu hidden" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="mobile-menu-card">
+          <div class="mobile-menu-head">
+            <strong>Menu</strong>
+            <button id="mobileMenuClose" class="nav-icon" type="button" aria-label="Close menu">&times;</button>
+          </div>
+          <div class="mobile-menu-links">
+            <a href="#home">Home</a>
+            <a href="#notices">Notices</a>
+            <a href="#tour">Campus Tour</a>
+            <a href="#programs">Programs</a>
+            <a href="#placements">Placements</a>
+            <a href="#recruiters">Recruiters</a>
+            <a href="#stats">Stats</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#facilities">Facilities</a>
+            <a href="#events">Events</a>
+            <a href="#principal">Principal</a>
+            <a href="#news">News</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#results">Results</a>
+            <a href="#syllabus">Syllabus</a>
+            <a href="#campus-map">Campus Map</a>
+            <a href="#event-access">Event Access</a>
+            <a href="#admissions">Admissions</a>
+            <a href="#enquiry">Enquiry</a>
+            <a href="#stories">Stories</a>
+            <a href="#highlights">Gallery</a>
+          </div>
+          <div class="mobile-menu-social" id="mobileSocial" aria-label="Social links"></div>
+          <div class="mobile-menu-actions">
+            <button id="mobileMapBtn" class="btn-outline" type="button">Open Map</button>
+            <button id="mobileLoginBtn" class="btn-primary" type="button">Login</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="home" class="hero reveal">
+        <div class="hero-slider" data-hero-slider aria-hidden="true">
+          <div class="hero-slide is-active">
+            <img src="/gallery/main-block.jpg" alt="" loading="eager" />
+          </div>
+          <div class="hero-slide">
+            <img src="/gallery/main-entrance.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="hero-slide">
+            <img src="/gallery/library-banner.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="hero-slide">
+            <img src="/gallery/auditorium-inside.jpg" alt="" loading="lazy" />
+          </div>
+          <div class="hero-slide">
+            <img src="/gallery/computer-lab.jpg" alt="" loading="lazy" />
+          </div>
+
+          <button class="hero-nav hero-prev" type="button" aria-label="Previous slide">&lt;</button>
+          <button class="hero-nav hero-next" type="button" aria-label="Next slide">&gt;</button>
+          <div class="hero-dots" aria-hidden="true"></div>
+        </div>
+        <div class="hero-overlay">
+          <p id="heroTag" class="tag">WELCOME TO EXCELLENCE</p>
+          <h2 id="heroTitleText" class="text-animate">CMR College of Engineering <span>&amp; Technology</span></h2>
+          <h3 id="heroLocation" class="text-animate">Kandlakoya, Medchal, Hyderabad, Telangana</h3>
+          <p id="heroSub" class="hero-sub">
+            Empowering minds and shaping futures through world-class education, innovative research,
+            and state-of-the-art infrastructure.
+          </p>
+          <div class="hero-actions">
+            <button id="heroChatBtn" class="btn-primary">Chat with Our AI Assistant</button>
+            
+            <button
+              id="exploreCampusBtn"
+              class="btn-ghost"
+              data-youtube="https://youtu.be/2-N6xccRifA?si=0b2Ivw1xdr7Rp8UM"
+              type="button"
+            >
+              <span id="exploreCampusLabel">Explore Campus</span>
+            </button>
+          </div>
+          <div class="hero-stats">
+            <article><strong>95%</strong><span>Placement Rate</span></article>
+            <article><strong>120+</strong><span>Recruiters</span></article>
+            <article><strong>40+</strong><span>Labs & Centers</span></article>
+          </div>
+        </div>
+      </section>
+
+<section id="notices" class="notice-ticker reveal" aria-label="Latest notices">
+        <div class="container ticker-wrap">
+          <div class="ticker-label">Latest</div>
+          <div id="tickerTrack" class="ticker-track" aria-live="polite"></div>
+        </div>
+      </section>
+
+<section id="student-dashboard" class="container dashboard reveal">
+        <div class="section-head">
+          <h3>Student Dashboard</h3>
+          <p>Continue recent chats and reopen your saved documents quickly.</p>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card card-lift">
+            <h4>Recent Conversations</h4>
+            <div id="dashboardChatCount" class="dashboard-count">0 chats</div>
+            <div id="dashboardChats" class="dashboard-list"></div>
+          </article>
+          <article class="dashboard-card card-lift">
+            <h4>Bookmarked Downloads</h4>
+            <div id="dashboardBookmarkCount" class="dashboard-count">0 saved</div>
+            <div id="dashboardBookmarks" class="dashboard-list"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="tour" class="container tour reveal">
+        <div class="tour-grid card-lift">
+          <div class="tour-copy">
+            <h3>Campus Tour</h3>
+            <p>
+              Take a quick walkthrough of the campus and facilities. You can also explore the scrolling highlights below.
+            </p>
+            <ul>
+              <li>Modern labs, library, and smart classrooms</li>
+              <li>Sports, auditorium, and student activity spaces</li>
+              <li>Support for admissions, exams, transport, and placements</li>
+            </ul>
+            <button id="tourOpenBtn" class="btn-primary" type="button">Watch on YouTube</button>
+          </div>
+          <div class="tour-video">
+            <div class="ratio">
+              <iframe
+                id="tourFrame"
+                title="CMR CET Campus Tour"
+                src="https://www.youtube-nocookie.com/embed/2-N6xccRifA?rel=0&modestbranding=1"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+</section>
+
+<section id="stories" class="container stories reveal">
+        <div class="section-head">
+          <h3>Campus Stories</h3>
+          <p>Instagram-style highlights. Tap a circle to view.</p>
+        </div>
+        <div id="storyChips" class="story-chips" aria-label="Campus stories"></div>
+      </section>
+
+<section id="highlights" class="container gallery-marquee reveal">
+        <div class="gallery-head">
+          <div>
+            <h3>Campus Highlights</h3>
+            <p>Trending scroll-style preview - click any photo to view full screen.</p>
+          </div>
+          <div class="gallery-hint">Drag / scroll * Tap to expand</div>
+        </div>
+
+        <div class="marquee" data-marquee>
+          <div class="marquee-row" data-track style="--duration: 34s">
+            <button class="marquee-item" type="button" data-src="/gallery/main-block.jpg" data-caption="Main Block">
+              <img src="/gallery/main-block.jpg" alt="Main block" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/main-entrance.jpg" data-caption="Main Entrance">
+              <img src="/gallery/main-entrance.jpg" alt="Main entrance" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/courtyard-view.jpg" data-caption="Courtyard View">
+              <img src="/gallery/courtyard-view.jpg" alt="Courtyard view" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/auditorium-block.jpg" data-caption="Auditorium Block">
+              <img src="/gallery/auditorium-block.jpg" alt="Auditorium block" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/auditorium-inside.jpg" data-caption="Auditorium (Inside)">
+              <img src="/gallery/auditorium-inside.jpg" alt="Auditorium inside" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/seminar-hall.jpg" data-caption="Seminar Hall">
+              <img src="/gallery/seminar-hall.jpg" alt="Seminar hall" loading="lazy" />
+            </button>
+          </div>
+
+          <div class="marquee-row reverse" data-track style="--duration: 38s">
+            <button class="marquee-item" type="button" data-src="/gallery/library-interior.jpg" data-caption="Library (Inside)">
+              <img src="/gallery/library-interior.jpg" alt="Library interior" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/library-banner.jpg" data-caption="Library">
+              <img src="/gallery/library-banner.jpg" alt="Library" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/computer-lab.jpg" data-caption="Computer Lab">
+              <img src="/gallery/computer-lab.jpg" alt="Computer lab" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/lab-session.jpg" data-caption="Lab Session">
+              <img src="/gallery/lab-session.jpg" alt="Lab session" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/classroom.jpg" data-caption="Classroom">
+              <img src="/gallery/classroom.jpg" alt="Classroom" loading="lazy" />
+            </button>
+            <button class="marquee-item" type="button" data-src="/gallery/study-hall.jpg" data-caption="Study Hall">
+              <img src="/gallery/study-hall.jpg" alt="Study hall" loading="lazy" />
+            </button>
+          </div>
+        </div>
+      </section>
+
+<section id="why" class="container why-choose reveal">
+        <h3>Why Choose CMR CET?</h3>
+        <p>Discover what makes us one of the leading engineering colleges in Hyderabad.</p>
+        <div class="why-grid">
+          <article class="card-lift stagger"><h4>Quality Education</h4><p>Curriculum aligned with industry standards and outcomes.</p></article>
+          <article class="card-lift stagger"><h4>Expert Faculty</h4><p>Mentorship from experienced faculty and domain practitioners.</p></article>
+          <article class="card-lift stagger"><h4>Top Placements</h4><p>Strong recruiter network and dedicated placement training.</p></article>
+          <article class="card-lift stagger"><h4>Modern Infrastructure</h4><p>Advanced labs, library, sports facilities, and smart classrooms.</p></article>
+        </div>
+      </section>
+
+<section id="programs" class="container programs reveal">
+        <div class="section-head">
+          <h3>Programs & Departments</h3>
+          <p>Tap a program to ask the assistant instantly.</p>
+        </div>
+        <div class="program-grid">
+          <button class="program-card card-lift" type="button" data-ask="Tell me about B.Tech CSE at CMR CET.">
+            <h4>CSE</h4><p>Computer Science & Engineering</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about B.Tech ECE at CMR CET.">
+            <h4>ECE</h4><p>Electronics & Communication</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about B.Tech EEE at CMR CET.">
+            <h4>EEE</h4><p>Electrical & Electronics</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about B.Tech Mechanical at CMR CET.">
+            <h4>ME</h4><p>Mechanical Engineering</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about B.Tech Civil at CMR CET.">
+            <h4>Civil</h4><p>Civil Engineering</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about AI & ML program at CMR CET.">
+            <h4>AI & ML</h4><p>Artificial Intelligence & ML</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about Data Science program at CMR CET.">
+            <h4>DS</h4><p>Data Science</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about Cyber Security program at CMR CET.">
+            <h4>Cyber</h4><p>Cyber Security</p>
+          </button>
+          <button class="program-card card-lift" type="button" data-ask="Tell me about CEER department at CMR CET.">
+            <h4>CEER</h4><p>CEER Department</p>
+          </button>
+        </div>
+      </section>
+
+<section id="placements" class="container placements reveal">
+        <div class="section-head">
+          <h3>Placements</h3>
+          <p>Training, drives, and career guidance through the placement cell.</p>
+        </div>
+        <div class="placement-grid">
+          <div class="card-lift placement-card">
+            <h4>Training Support</h4>
+            <p>Aptitude, communication, resume building, and mock interviews.</p>
+          </div>
+          <div class="card-lift placement-card">
+            <h4>Campus Drives</h4>
+            <p>Opportunities with IT and core companies based on eligibility.</p>
+          </div>
+          <div class="card-lift placement-card">
+            <h4>Recruiter Spotlight</h4>
+            <p class="chips" aria-label="Recruiter list">
+              <span>Tech</span><span>Core</span><span>Startups</span><span>Services</span><span>Product</span>
+            </p>
+          </div>
+        </div>
+        <div class="section-head placement-tracker-head">
+          <h3>Placement & Internship Tracker</h3>
+          <p>Filter active opportunities by company, branch, role type, and application status.</p>
+        </div>
+        <div class="placement-filters card-lift">
+          <input id="placementSearch" type="search" placeholder="Search company or role" />
+          <select id="placementBranch">
+            <option value="">All Branches</option>
+            <option value="CSE">CSE</option>
+            <option value="CSD">CSD</option>
+            <option value="CSM">CSM</option>
+            <option value="AIML">AIML</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+            <option value="CIVIL">CIVIL</option>
+          </select>
+          <select id="placementType">
+            <option value="">All Types</option>
+            <option value="PLACEMENT">Placement</option>
+            <option value="INTERNSHIP">Internship</option>
+          </select>
+          <select id="placementStatus">
+            <option value="">All Status</option>
+            <option value="OPEN">Open</option>
+            <option value="UPCOMING">Upcoming</option>
+            <option value="CLOSED">Closed</option>
+          </select>
+        </div>
+        <div id="placementStatusNote" class="form-status" role="status" aria-live="polite"></div>
+        <div id="placementTrackerGrid" class="placement-tracker-grid"></div>
+      </section>
+
+<section id="recruiters" class="container recruiters reveal">
+        <div class="section-head">
+          <h3>Top Recruiters</h3>
+          <p>Trusted by recruiters across tech, core, and services.</p>
+        </div>
+        <div class="logo-strip card-lift" aria-label="Recruiters logo strip">
+          <div id="recruiterStrip" class="logo-track"></div>
+        </div>
+      </section>
+
+<section id="stats" class="container stats reveal" aria-label="Campus stats">
+        <div class="stats-grid">
+          <article class="card-lift stat-card">
+            <strong class="stat-number" data-count="95">0</strong>
+            <span class="stat-label">Placement Rate (%)</span>
+          </article>
+          <article class="card-lift stat-card">
+            <strong class="stat-number" data-count="120">0</strong>
+            <span class="stat-label">Recruiters</span>
+          </article>
+          <article class="card-lift stat-card">
+            <strong class="stat-number" data-count="40">0</strong>
+            <span class="stat-label">Labs & Centers</span>
+          </article>
+          <article class="card-lift stat-card">
+            <strong class="stat-number" data-count="12">0</strong>
+            <span class="stat-label">Departments</span>
+          </article>
+        </div>
+      </section>
+
+<section id="testimonials" class="container testimonials reveal">
+        <div class="section-head">
+          <h3>Student Stories</h3>
+          <p>What students say about campus life and support.</p>
+        </div>
+        <div class="testimonial-shell card-lift">
+          <button class="t-nav t-prev" type="button" aria-label="Previous testimonial">&lt;</button>
+          <div id="testimonialViewport" class="t-viewport" aria-live="polite"></div>
+          <button class="t-nav t-next" type="button" aria-label="Next testimonial">&gt;</button>
+          <div id="testimonialDots" class="t-dots" aria-hidden="true"></div>
+        </div>
+      </section>
+
+<section id="facilities" class="container facilities reveal">
+        <div class="section-head">
+          <h3>Campus Facilities</h3>
+          <p>Modern infrastructure designed for learning and growth.</p>
+        </div>
+        <div id="facilityGrid" class="facility-grid"></div>
+      </section>
+
+<section id="events" class="container events reveal">
+        <div class="section-head">
+          <h3>Events & Clubs</h3>
+          <p>Upcoming events and student activities.</p>
+        </div>
+        <div id="eventsGrid" class="events-grid"></div>
+      </section>
+
+<section id="event-access" class="container event-access reveal">
+        <div class="section-head">
+          <h3 id="eventAccessTitle">Event Registration & Attendance</h3>
+          <p id="eventAccessDesc">Register for an event, receive your pass code, and mark attendance at the venue.</p>
+        </div>
+        <div class="event-access-grid">
+          <div class="event-access-card card-lift">
+            <h4 id="eventRegisterTitle">Register for Event</h4>
+            <form id="eventRegisterForm" class="contact-form">
+              <input id="eventRegisterName" name="name" type="text" placeholder="Full Name" required />
+              <input id="eventRegisterEmail" name="email" type="email" placeholder="Email Address" required />
+              <select id="eventRegisterSelect" name="eventTitle" required>
+                <option value="">Select Event</option>
+              </select>
+              <button id="eventRegisterBtn" class="btn-primary" type="submit">Register Now</button>
+              <div id="eventRegisterStatus" class="form-status" role="status" aria-live="polite"></div>
+              <div id="eventRegisterOutput" class="results-output hidden" aria-live="polite"></div>
+            </form>
+          </div>
+          <div class="event-access-card card-lift">
+            <h4 id="eventAttendanceTitle">Mark Attendance</h4>
+            <form id="eventAttendanceForm" class="contact-form">
+              <input id="eventAttendanceCode" name="registrationId" type="text" placeholder="Enter Pass Code" required />
+              <button id="eventAttendanceBtn" class="btn-outline" type="submit">Mark Attendance</button>
+              <div id="eventAttendanceStatus" class="form-status" role="status" aria-live="polite"></div>
+              <div id="eventAttendanceOutput" class="results-output hidden" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+<section id="principal" class="container principal reveal">
+        <div class="principal-card card-lift">
+          <div class="principal-photo" aria-hidden="true">CMR CET</div>
+          <div class="principal-copy">
+            <h3>Principal's Message</h3>
+            <p>
+              At CMR College of Engineering &amp; Technology, we are committed to academic excellence,
+              innovation, and the holistic growth of every student. We encourage learners to combine
+              strong technical foundations with ethics, creativity, and leadership.
+            </p>
+            <p>
+              Our campus is designed to support research, industry readiness, and meaningful student
+              experiences that prepare graduates for global opportunities.
+            </p>
+            <div class="principal-sign">Dr. Rajesh Kumar, Principal</div>
+          </div>
+        </div>
+      </section>
+
+<section id="news" class="container news reveal">
+        <div class="section-head">
+          <h3>News & Updates</h3>
+          <p>Highlights and important updates from campus.</p>
+        </div>
+        <div id="newsGrid" class="news-grid"></div>
+      </section>
+
+<section id="faqs" class="container faqs reveal">
+        <div class="section-head">
+          <h3>Quick FAQs</h3>
+          <p>Fast answers for the most common student questions.</p>
+        </div>
+        <div id="faqAccordion" class="faq-accordion" aria-label="Frequently asked questions"></div>
+      </section>
+
+<section id="downloads" class="container downloads reveal">
+        <div class="section-head">
+          <h3>Downloads</h3>
+          <p>Brochure, calendar, and important documents.</p>
+        </div>
+        <div id="downloadGrid" class="download-grid"></div>
+        <p class="muted-note">
+          To add PDFs, place files in <code>public/downloads/</code> and update <code>public/data/downloads.json</code>.
+        </p>
+      </section>
+
+<section id="scholarships" class="container scholarships reveal">
+        <div class="section-head">
+          <h3>Scholarship & Fee Assistance Portal</h3>
+          <p>Find scholarships, fee reimbursement schemes, deadlines, and required documents in one place.</p>
+        </div>
+        <div class="scholarship-filters card-lift">
+          <input id="scholarshipSearch" type="search" placeholder="Search scholarship or scheme" />
+          <select id="scholarshipCategory">
+            <option value="">All Categories</option>
+            <option value="MERIT">Merit</option>
+            <option value="GOVERNMENT">Government</option>
+            <option value="REIMBURSEMENT">Fee Reimbursement</option>
+            <option value="MINORITY">Minority</option>
+          </select>
+          <select id="scholarshipYear">
+            <option value="">All Years</option>
+            <option value="1ST YEAR">1st Year</option>
+            <option value="2ND YEAR">2nd Year</option>
+            <option value="3RD YEAR">3rd Year</option>
+            <option value="4TH YEAR">4th Year</option>
+            <option value="ALL YEARS">All Years</option>
+          </select>
+          <select id="scholarshipType">
+            <option value="">All Types</option>
+            <option value="SCHOLARSHIP">Scholarship</option>
+            <option value="FEE ASSISTANCE">Fee Assistance</option>
+            <option value="REIMBURSEMENT">Reimbursement</option>
+          </select>
+        </div>
+        <div id="scholarshipStatusNote" class="form-status" role="status" aria-live="polite"></div>
+        <div id="scholarshipGrid" class="scholarship-grid"></div>
+      </section>
+
+<section id="transport-hostel" class="container transport-hostel reveal">
+        <div class="section-head">
+          <h3>Transport & Hostel Finder</h3>
+          <p>Search bus routes, boarding points, and hostel options with fee and contact details.</p>
+        </div>
+        <div class="transport-hostel-grid">
+          <article class="transport-panel card-lift">
+            <div class="panel-head">
+              <h4>Bus Routes</h4>
+              <p>Filter routes by area, route code, or boarding point.</p>
+            </div>
+            <div class="transport-filters">
+              <input id="transportSearch" type="search" placeholder="Search area or boarding point" />
+              <select id="transportArea">
+                <option value="">All Areas</option>
+                <option value="SECUNDERABAD">Secunderabad</option>
+                <option value="UPPAL">Uppal</option>
+                <option value="KUKATPALLY">Kukatpally</option>
+                <option value="MIYAPUR">Miyapur</option>
+                <option value="LB NAGAR">LB Nagar</option>
+              </select>
+            </div>
+            <div id="transportStatusNote" class="form-status" role="status" aria-live="polite"></div>
+            <div id="transportRouteGrid" class="transport-route-grid"></div>
+          </article>
+          <article class="hostel-panel card-lift">
+            <div class="panel-head">
+              <h4>Hostel Options</h4>
+              <p>Compare accommodation type, annual fee, facilities, and warden contacts.</p>
+            </div>
+            <div id="hostelGrid" class="hostel-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="faculty-directory" class="container faculty-directory reveal">
+        <div class="section-head">
+          <h3>Faculty & Department Directory</h3>
+          <p>Search faculty members by department, role, specialization, or contact details.</p>
+        </div>
+        <div class="faculty-filters card-lift">
+          <input id="facultySearch" type="search" placeholder="Search faculty name or specialization" />
+          <select id="facultyDepartment">
+            <option value="">All Departments</option>
+            <option value="CSE">CSE</option>
+            <option value="CSD">CSD</option>
+            <option value="CSM">CSM</option>
+            <option value="AIML">AIML</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+            <option value="CIVIL">CIVIL</option>
+          </select>
+          <select id="facultyRole">
+            <option value="">All Roles</option>
+            <option value="HOD">HOD</option>
+            <option value="PROFESSOR">Professor</option>
+            <option value="ASSOCIATE PROFESSOR">Associate Professor</option>
+            <option value="ASSISTANT PROFESSOR">Assistant Professor</option>
+            <option value="COORDINATOR">Coordinator</option>
+          </select>
+        </div>
+        <div id="facultyStatusNote" class="form-status" role="status" aria-live="polite"></div>
+        <div id="facultyGrid" class="faculty-grid"></div>
+      </section>
+
+<section id="exam-hub" class="container exam-hub reveal">
+        <div class="section-head">
+          <h3>Exam Cell & Academic Calendar Hub</h3>
+          <p>Check internal and external exam schedules, hall-ticket instructions, and important academic dates.</p>
+        </div>
+        <div class="exam-hub-grid">
+          <article class="exam-panel card-lift">
+            <div class="panel-head">
+              <h4>Exam Timetables</h4>
+              <p>Filter schedules by exam type, year, and semester.</p>
+            </div>
+            <div class="exam-filters">
+              <select id="examTypeFilter">
+                <option value="">All Exam Types</option>
+                <option value="INTERNAL">Internal</option>
+                <option value="EXTERNAL">External</option>
+              </select>
+              <select id="examYearFilter">
+                <option value="">All Years</option>
+                <option value="1ST YEAR">1st Year</option>
+                <option value="2ND YEAR">2nd Year</option>
+                <option value="3RD YEAR">3rd Year</option>
+                <option value="4TH YEAR">4th Year</option>
+              </select>
+              <select id="examSemesterFilter">
+                <option value="">All Semesters</option>
+                <option value="SEM 1">Sem 1</option>
+                <option value="SEM 2">Sem 2</option>
+                <option value="SEM 3">Sem 3</option>
+                <option value="SEM 4">Sem 4</option>
+                <option value="SEM 5">Sem 5</option>
+                <option value="SEM 6">Sem 6</option>
+                <option value="SEM 7">Sem 7</option>
+                <option value="SEM 8">Sem 8</option>
+              </select>
+            </div>
+            <div id="examStatusNote" class="form-status" role="status" aria-live="polite"></div>
+            <div id="examScheduleGrid" class="exam-schedule-grid"></div>
+          </article>
+          <article class="calendar-panel card-lift">
+            <div class="panel-head">
+              <h4>Academic Calendar & Hall Ticket Help</h4>
+              <p>Important dates, document reminders, and exam-cell guidance.</p>
+            </div>
+            <div id="calendarGrid" class="calendar-grid"></div>
+            <div id="hallTicketGuide" class="hall-ticket-guide"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="alumni-mentorship" class="container alumni-mentorship reveal">
+        <div class="section-head">
+          <h3>Alumni Success & Mentorship Portal</h3>
+          <p>Explore alumni achievements and connect with mentors by department and career path.</p>
+        </div>
+        <div class="alumni-grid">
+          <article class="alumni-panel card-lift">
+            <div class="panel-head">
+              <h4>Featured Alumni</h4>
+              <p>Success stories across placements, higher studies, and startups.</p>
+            </div>
+            <div id="alumniStoriesGrid" class="alumni-stories-grid"></div>
+          </article>
+          <article class="mentor-panel card-lift">
+            <div class="panel-head">
+              <h4>Mentor Directory</h4>
+              <p>Filter mentors by department and focus area.</p>
+            </div>
+            <div class="mentor-filters">
+              <select id="mentorDepartmentFilter">
+                <option value="">All Departments</option>
+                <option value="CSE">CSE</option>
+                <option value="CSD">CSD</option>
+                <option value="CSM">CSM</option>
+                <option value="AIML">AIML</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+              </select>
+              <select id="mentorFocusFilter">
+                <option value="">All Focus Areas</option>
+                <option value="PLACEMENTS">Placements</option>
+                <option value="HIGHER STUDIES">Higher Studies</option>
+                <option value="STARTUPS">Startups</option>
+              </select>
+            </div>
+            <div id="mentorStatusNote" class="form-status" role="status" aria-live="polite"></div>
+            <div id="mentorGrid" class="mentor-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="research-innovation" class="container research-innovation reveal">
+        <div class="section-head">
+          <h3>Research, Labs & Innovation Hub</h3>
+          <p>Explore research labs, innovation cells, and student project showcases across departments.</p>
+        </div>
+        <div class="research-grid">
+          <article class="research-panel card-lift">
+            <div class="panel-head">
+              <h4>Labs & Research Centers</h4>
+              <p>Filter labs by department and view focus areas.</p>
+            </div>
+            <div class="research-filters">
+              <select id="researchDepartmentFilter">
+                <option value="">All Departments</option>
+                <option value="CSE">CSE</option>
+                <option value="CSD">CSD</option>
+                <option value="CSM">CSM</option>
+                <option value="AIML">AIML</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+              </select>
+            </div>
+            <div id="researchStatusNote" class="form-status" role="status" aria-live="polite"></div>
+            <div id="researchLabGrid" class="research-lab-grid"></div>
+          </article>
+          <article class="innovation-panel card-lift">
+            <div class="panel-head">
+              <h4>Innovation & Student Projects</h4>
+              <p>Highlights from student teams, startups, patents, and prototypes.</p>
+            </div>
+            <div id="innovationGrid" class="innovation-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="clubs-hub" class="container clubs-hub reveal">
+        <div class="section-head">
+          <h3>Student Clubs & Communities Hub</h3>
+          <p>Discover technical, cultural, and sports clubs with coordinators, faculty in-charge, and activity highlights.</p>
+        </div>
+        <div class="clubs-grid">
+          <article class="clubs-panel card-lift">
+            <div class="panel-head">
+              <h4>Club Directory</h4>
+              <p>Filter clubs by category and explore leadership details.</p>
+            </div>
+            <div class="club-filters">
+              <select id="clubCategoryFilter">
+                <option value="">All Categories</option>
+                <option value="TECHNICAL">Technical</option>
+                <option value="CULTURAL">Cultural</option>
+                <option value="SPORTS">Sports</option>
+                <option value="COMMUNITY">Community</option>
+              </select>
+            </div>
+            <div id="clubStatusNote" class="form-status" role="status" aria-live="polite"></div>
+            <div id="clubGrid" class="club-grid"></div>
+          </article>
+          <article class="club-activity-panel card-lift">
+            <div class="panel-head">
+              <h4>Upcoming Activities</h4>
+              <p>See the latest student leadership and club activity highlights.</p>
+            </div>
+            <div id="clubActivityGrid" class="club-activity-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="social-impact-hub" class="container social-impact-hub reveal">
+        <div class="section-head">
+          <h3>NSS / NCC / Social Impact Hub</h3>
+          <p>Explore service activities, outreach drives, volunteer opportunities, and student leadership initiatives.</p>
+        </div>
+        <div class="social-impact-grid">
+          <article class="impact-panel card-lift">
+            <div class="panel-head">
+              <h4>Programs & Units</h4>
+              <p>See active social impact wings and their campus focus areas.</p>
+            </div>
+            <div id="impactUnitGrid" class="impact-unit-grid"></div>
+          </article>
+          <article class="volunteer-panel card-lift">
+            <div class="panel-head">
+              <h4>Drives & Volunteer Highlights</h4>
+              <p>Recent activities, camps, and student participation opportunities.</p>
+            </div>
+            <div id="impactActivityGrid" class="impact-activity-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="parent-helpdesk" class="container parent-helpdesk reveal">
+        <div class="section-head">
+          <h3>Parent Information & Visitor Help Desk</h3>
+          <p>Quick campus visit guidance, parent FAQs, office timings, and essential support contacts.</p>
+        </div>
+        <div class="parent-helpdesk-grid">
+          <article class="parent-info-panel card-lift">
+            <div class="panel-head">
+              <h4>Visit & Support Information</h4>
+              <p>Visitor-ready guidance for parents and guardians.</p>
+            </div>
+            <div id="parentInfoGrid" class="parent-info-grid"></div>
+          </article>
+          <article class="parent-faq-panel card-lift">
+            <div class="panel-head">
+              <h4>Parent FAQs</h4>
+              <p>Common parent questions and quick answers.</p>
+            </div>
+            <div id="parentFaqGrid" class="parent-faq-grid"></div>
+          </article>
+        </div>
+      </section>
+
+<section id="syllabus" class="container syllabus reveal">
+        <div class="section-head">
+          <h3 id="syllabusTitle">Syllabus Finder</h3>
+          <p id="syllabusDesc">Search and filter syllabus documents by department and regulation.</p>
+        </div>
+        <div class="syllabus-controls card-lift">
+          <input id="syllabusSearch" type="search" placeholder="Search syllabus (e.g., CSE, R25, CEER)" />
+          <select id="syllabusDept">
+            <option value="">All Departments</option>
+            <option value="CSE">CSE</option>
+            <option value="CSD">CSD</option>
+            <option value="CSM">CSM</option>
+            <option value="AIM">AIM</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MECH">MECH</option>
+            <option value="CIVIL">CIVIL</option>
+            <option value="CEER">CEER</option>
+          </select>
+          <select id="syllabusRegulation">
+            <option value="">All Regulations</option>
+            <option value="R22">R22</option>
+            <option value="R25">R25</option>
+          </select>
+        </div>
+        <div id="syllabusStatus" class="form-status" role="status" aria-live="polite"></div>
+        <div id="syllabusGrid" class="download-grid"></div>
+      </section>
+
+<section id="results" class="container results reveal">
+        <div class="results-grid card-lift">
+          <div>
+          <h3 id="resultsTitle">Student Results Checker</h3>
+          <p id="resultsDesc">Enter your hall ticket number to view latest semester result details.</p>
+            <p class="muted-note">Example: <code>24H51A05H9</code></p>
+          </div>
+          <form id="resultsForm" class="contact-form">
+            <input id="resultsHallTicket" name="hallTicket" type="text" placeholder="Enter Hall Ticket Number" required />
+            <button id="checkResultBtn" class="btn-primary" type="submit">Check Result</button>
+            <div id="resultsStatus" class="form-status" role="status" aria-live="polite"></div>
+            <div id="resultsOutput" class="results-output hidden" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+<section id="admissions" class="container admissions reveal">
+        <div class="admission-grid card-lift">
+          <div>
+            <h3 id="admissionTitle">Admission Application</h3>
+            <p id="admissionDesc">Submit your details to receive an application ID and track your admission status.</p>
+            <p class="muted-note">Use your application ID in the tracker below.</p>
+          </div>
+          <form id="admissionForm" class="contact-form">
+            <input id="admissionName" name="name" type="text" placeholder="Full Name" required />
+            <input id="admissionEmail" name="email" type="email" placeholder="Email Address" required />
+            <input id="admissionPhone" name="phone" type="text" placeholder="Phone Number" required />
+            <input id="admissionProgram" name="program" type="text" placeholder="Program (e.g., B.Tech CSE)" required />
+            <button id="submitApplicationBtn" class="btn-primary" type="submit">Submit Application</button>
+            <div id="admissionStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+        <div class="admission-grid card-lift">
+          <div>
+            <h3 id="trackTitle">Track Application</h3>
+            <p id="trackDesc">Check current status using your application ID.</p>
+          </div>
+          <form id="admissionTrackForm" class="contact-form">
+            <input id="admissionTrackId" name="applicationId" type="text" placeholder="Application ID (e.g., CMR-20260331-AB12CD)" required />
+            <button id="checkStatusBtn" class="btn-outline" type="submit">Check Status</button>
+            <div id="admissionTrackStatus" class="form-status" role="status" aria-live="polite"></div>
+            <div id="admissionTrackOutput" class="results-output hidden" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+<section id="campus-map" class="container campus-map reveal">
+        <div class="section-head">
+          <h3 id="campusMapTitle">Interactive Campus Map</h3>
+          <p id="campusMapDesc">Click any building marker to open location in Google Maps.</p>
+        </div>
+        <div class="campus-map-grid card-lift">
+          <div class="campus-map-visual">
+            <img src="/gallery/main-block.jpg" alt="CMR CET campus map view" loading="lazy" />
+            <button class="campus-marker" type="button" data-label="Main Block" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw" style="top:36%;left:46%;">1</button>
+            <button class="campus-marker" type="button" data-label="Library" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw" style="top:28%;left:62%;">2</button>
+            <button class="campus-marker" type="button" data-label="Auditorium" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw" style="top:45%;left:66%;">3</button>
+            <button class="campus-marker" type="button" data-label="Computer Lab" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw" style="top:55%;left:38%;">4</button>
+          </div>
+          <div class="campus-map-list">
+            <button class="campus-link" type="button" data-label="Main Block" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw">1. Main Block</button>
+            <button class="campus-link" type="button" data-label="Library" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw">2. Library</button>
+            <button class="campus-link" type="button" data-label="Auditorium" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw">3. Auditorium</button>
+            <button class="campus-link" type="button" data-label="Computer Lab" data-map="https://maps.app.goo.gl/RLzZibjFNfGEGFZV6?g_st=aw">4. Computer Lab</button>
+            <div id="campusMapStatus" class="form-status" role="status" aria-live="polite">Tap a marker to open in maps.</div>
+          </div>
+        </div>
+      </section>
+
+<section id="enquiry" class="container enquiry reveal">
+        <div class="enquiry-grid card-lift">
+          <div>
+            <h3>Send an Enquiry</h3>
+            <p>Fill this form and we will get back to you through the office.</p>
+            <div class="mini-contact">
+              <div><strong>Email:</strong> cmrcollegeofeng@cmrcet.ac.in</div>
+              <div><strong>Phone:</strong> +91 8639112657</div>
+            </div>
+          </div>
+          <form id="contactForm" class="contact-form">
+            <input name="name" type="text" placeholder="Your name" required />
+            <input name="email" type="email" placeholder="Your email" required />
+            <input name="subject" type="text" placeholder="Subject" required />
+            <textarea name="message" rows="4" placeholder="Message" required></textarea>
+            <button class="btn-primary" type="submit">Submit</button>
+            <div id="contactStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+      <footer id="contact" class="site-footer reveal">
+        <div class="container footer-grid">
+          <div>
+            <h4>CMR College of Engineering &amp; Technology</h4>
+            <p>Empowering students with quality education and innovative learning experiences.</p>
+          </div>
+          <div>
+            <h4>Contact Us</h4>
+            <p>Kandlakoya, Medchal, Hyderabad, Telangana</p>
+            <p>+91 8639112657</p>
+            <p>cmrcollegeofeng@cmrcet.ac.in</p>
+          </div>
+          <div>
+            <h4>Quick Links</h4>
+            <a href="#notices">Notices</a>
+            <a href="#tour">Campus Tour</a>
+            <a href="#programs">Programs</a>
+            <a href="#downloads">Downloads</a>
+            <a href="#results">Results</a>
+            <a href="#syllabus">Syllabus</a>
+            <a href="#campus-map">Campus Map</a>
+            <a href="#event-access">Event Access</a>
+            <a href="#admissions">Admissions</a>
+          </div>
+          <div>
+            <h4>Administration</h4>
+            <p>Principal: Dr. Rajesh Kumar</p>
+            <p>Office Hours: Mon - Fri, 9:00 AM - 5:00 PM</p>
+            <div class="social-row" id="socialRow" aria-label="Social links"></div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="loginPage" class="login-page hidden fade-in">
+      <div class="login-background-shape"></div>
+      <div class="login-container">
+        <button id="backToHomeBtn" class="back-link" type="button">Back to Home</button>
+        <div class="login-layout card-lift">
+          <section class="login-intro">
+            <p class="login-badge">Student Portal Access</p>
+            <h2 class="text-animate">Welcome Back to CMR CET</h2>
+            <p class="text-animate">
+              Sign in to continue to your AI assistant for admissions, courses, exam schedules,
+              placements, and campus services.
+            </p>
+            <ul class="text-animate">
+              <li>Personalized chat history</li>
+              <li>Faster query resolution</li>
+              <li>Secure student session</li>
+            </ul>
+          </section>
+          <section class="login-card">
+            <h3 class="text-animate">Login</h3>
+            <p class="text-animate">Use your details to enter the AI support dashboard.</p>
+            <div class="login-tabs">
+              <button id="emailTabBtn" type="button" class="tab-btn active">Email Login</button>
+              <button id="scanTabBtn" type="button" class="tab-btn">Barcode Scan</button>
+            </div>
+
+            <form id="emailLoginForm" class="login-form">
+              <input id="nameInput" type="text" placeholder="Full Name" required />
+              <input id="emailInput" type="email" placeholder="College Email" required />
+              <button type="submit" class="btn-primary">Continue to Chat</button>
+            </form>
+
+            <div id="googleLogin" class="google-login" aria-label="Google login">
+              <div class="divider"><span>or</span></div>
+              <button id="googleFallbackBtn" class="btn-outline google-fallback" type="button" disabled>
+                <img class="google-icon" src="/icons/google.svg" alt="" />
+                <span class="sr-only">Sign in with Google</span>
+              </button>
+              <div id="googleBtn" class="google-btn hidden"></div>
+              <p id="googleNote" class="google-note">Set <code>GOOGLE_CLIENT_ID</code> in <code>.env</code> to enable Google login.</p>
+            </div>
+
+            <div id="scanLoginPanel" class="scan-panel hidden">
+              <div class="scan-frame">
+                <video id="scannerVideo" playsinline muted></video>
+                <canvas id="scannerCanvas"></canvas>
+                <div class="scan-line"></div>
+              </div>
+              <div class="scan-actions">
+                <button id="startScanBtn" type="button" class="btn-primary">Start Scan</button>
+                <button id="captureScanBtn" type="button" class="btn-ghost">Capture</button>
+                <button id="stopScanBtn" type="button" class="btn-outline">Stop</button>
+              </div>
+              <small id="scanStatus" class="otp-status">
+                Allow camera access to scan student QR or barcode.
+              </small>
+              <div class="scan-manual">
+                <input id="scanFallbackInput" type="text" placeholder="Or enter Student ID / Email" />
+                <button id="scanFallbackBtn" type="button" class="btn-outline">Continue</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <div id="chatPage" class="chat-page hidden fade-in">
+      <header class="chat-header glass">
+        <div class="brand-wrap">
+          <div class="logo">CMR</div>
+          <div>
+            <h1>CMR College of Engineering</h1>
+            <p>&amp; TECHNOLOGY</p>
+          </div>
+        </div>
+        <nav class="chat-nav">
+          <button id="chatHomeBtn">Home</button>
+          <button class="active">Chat</button>
+          <button id="historyBtn">History</button>
+          <select id="langSelectChat" class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="te">TE</option>
+          </select>
+          <button id="themeToggleChat" type="button" class="theme-toggle" onclick="window.toggleThemeManual && window.toggleThemeManual()" aria-pressed="false" aria-label="Toggle dark mode">
+  <span class="icon-sun" aria-hidden="true"></span>
+  <span class="icon-moon" aria-hidden="true"></span>
+</button>
+          <span id="welcomeUser"></span>
+          <button id="logoutBtn" class="btn-outline">Logout</button>
+        </nav>
+      </header>
+
+      <main class="chat-layout">
+        <aside class="left-panel card-lift">
+          <div id="leftCampus" class="left-mode">
+            <div class="campus-card">
+              <p>HYDERABAD CAMPUS</p>
+              <h3>Welcome to CMR CET</h3>
+            </div>
+            <div class="left-copy">
+              Experience our state-of-the-art campus virtually. Ask me anything about admissions,
+              programs, fees, exams, transport, and campus life.
+            </div>
+            <div class="pill">Academic Excellence - Ask about B.Tech and M.Tech programs</div>
+            <div class="pill">24/7 Assistance - Instant answers to student queries</div>
+            <button id="openHistoryBtn" class="btn-light history-open" type="button">Chat History</button>
+          </div>
+
+          <div id="leftHistory" class="left-mode hidden">
+            <div class="history-head">
+              <strong>Chat History</strong>
+              <button id="closeHistoryBtn" class="history-close" type="button" aria-label="Back to campus panel">&larr;</button>
+            </div>
+            <div class="history-actions">
+              <input id="historySearch" type="search" placeholder="Search chats..." autocomplete="off" />
+              <button id="newChatBtn" class="btn-primary" type="button">New chat</button>
+            </div>
+            <div id="historyPanel" class="history-panel history-panel-full"></div>
+          </div>
+        </aside>
+
+        <section class="right-panel card-lift">
+          <div id="messages" class="messages"></div>
+          <form id="chatForm" class="composer">
+            <input id="questionInput" type="text" placeholder="Ask about admissions, courses, facilities..." required />
+            <button id="requestHumanBtn" type="button" class="btn-outline">Request Human Support</button>
+            <button id="sendBtn" type="submit">Send</button>
+          </form>
+          <p id="handoffStatus" class="form-status handoff-status" role="status" aria-live="polite"></p>
+          <p id="warnText" class="warn">AI can make mistakes. Verify important information with the college administration.</p>
+        </section>
+      </main>
+    </div>
+
+    <div class="quick-actions" id="quickActions" aria-label="Quick actions">
+      <a class="qa-btn" href="tel:+918639112657" aria-label="Call college">
+        <img class="qa-icon" src="/icons/phone.svg" alt="" />
+        <span class="sr-only">Call</span>
+      </a>
+      <a class="qa-btn" href="mailto:cmrcollegeofeng@cmrcet.ac.in" aria-label="Email college">
+        <img class="qa-icon" src="/icons/mail.svg" alt="" />
+        <span class="sr-only">Email</span>
+      </a>
+      <a class="qa-btn" href="https://wa.me/918639112657" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <img class="qa-icon qa-icon-wa" src="/icons/whatsapp.svg" alt="" />
+        <span class="sr-only">WhatsApp</span>
+      </a>
+      <button class="qa-btn" id="qaMapBtn" type="button" aria-label="Open map">
+        <img class="qa-icon" src="/icons/map.svg" alt="" />
+        <span class="sr-only">Map</span>
+      </button>
+    </div>
+
+    <button id="backToTop" class="back-to-top hidden" type="button" aria-label="Back to top">&uarr;</button>
+
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Gallery image">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close image">&times;</button>
+      <div class="lightbox-inner" role="document">
+        <div id="storyProgress" class="story-progress hidden" aria-hidden="true"></div>
+        <button id="lightboxPrev" class="lightbox-nav hidden" type="button" aria-label="Previous">&lt;</button>
+        <button id="lightboxNext" class="lightbox-nav hidden" type="button" aria-label="Next">&gt;</button>
+        <img id="lightboxImg" alt="" />
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <nav class="mobile-dock" aria-label="Quick navigation">
+      <a href="#home" class="dock-item" aria-label="Home">
+        <img src="/icons/home.svg" alt="" />
+        <span>Home</span>
+      </a>
+      <a href="#tour" class="dock-item" aria-label="Tour">
+        <img src="/icons/play.svg" alt="" />
+        <span>Tour</span>
+      </a>
+      <button id="dockChatBtn" class="dock-item" type="button" aria-label="Chat">
+        <img src="/icons/chat.svg" alt="" />
+        <span>Chat</span>
+      </button>
+      <button id="dockMapBtn" class="dock-item" type="button" aria-label="Map">
+        <img src="/icons/map.svg" alt="" />
+        <span>Map</span>
+      </button>
+    </nav>
+
+    <script defer src="/vendor/zxing-browser.min.js"></script>
+    <script src="/app.js"></script>
+    <script>
+      (function () {
+        const menu = document.getElementById("mobileMenu");
+        const openBtn = document.getElementById("mobileMenuBtn");
+        const closeBtn = document.getElementById("mobileMenuClose");
+        if (!menu || !openBtn) return;
+
+        function openMenu() {
+          menu.classList.remove("hidden");
+          document.body.style.overflow = "hidden";
+        }
+
+        function closeMenu() {
+          menu.classList.add("hidden");
+          document.body.style.overflow = "";
+        }
+
+        openBtn.addEventListener("click", openMenu);
+        if (closeBtn) closeBtn.addEventListener("click", closeMenu);
+
+        menu.addEventListener("click", (event) => {
+          if (!event.target.closest(".mobile-menu-card")) closeMenu();
+        });
+
+        menu.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", closeMenu);
+        });
+      })();
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
+
+

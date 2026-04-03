@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Dr. S. Anuradha",
+    "department": "CSE",
+    "role": "HOD",
+    "specialization": "Artificial Intelligence, Machine Learning",
+    "email": "hod.cse@cmrcet.ac.in",
+    "contact": "+91 90000 33001"
+  },
+  {
+    "name": "Dr. V. Praveen Kumar",
+    "department": "ECE",
+    "role": "PROFESSOR",
+    "specialization": "Embedded Systems, VLSI Design",
+    "email": "praveen.ece@cmrcet.ac.in",
+    "contact": "+91 90000 33002"
+  },
+  {
+    "name": "Ms. N. Sravani",
+    "department": "AIML",
+    "role": "ASSISTANT PROFESSOR",
+    "specialization": "Deep Learning, Data Analytics",
+    "email": "sravani.aiml@cmrcet.ac.in",
+    "contact": "+91 90000 33003"
+  },
+  {
+    "name": "Mr. P. Kiran",
+    "department": "CSD",
+    "role": "COORDINATOR",
+    "specialization": "Cloud Computing, Full Stack Development",
+    "email": "kiran.csd@cmrcet.ac.in",
+    "contact": "+91 90000 33004"
+  },
+  {
+    "name": "Dr. R. Lakshmi",
+    "department": "EEE",
+    "role": "ASSOCIATE PROFESSOR",
+    "specialization": "Power Systems, Renewable Energy",
+    "email": "lakshmi.eee@cmrcet.ac.in",
+    "contact": "+91 90000 33005"
+  },
+  {
+    "name": "Mr. M. Naresh",
+    "department": "MECH",
+    "role": "ASSISTANT PROFESSOR",
+    "specialization": "Thermal Engineering, CAD/CAM",
+    "email": "naresh.mech@cmrcet.ac.in",
+    "contact": "+91 90000 33006"
+  }
+]

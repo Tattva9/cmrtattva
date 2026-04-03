@@ -1,0 +1,80 @@
+[
+  {
+    "company": "Infosys",
+    "role": "Systems Engineer",
+    "type": "PLACEMENT",
+    "branches": ["CSE", "CSD", "CSM", "ECE", "EEE"],
+    "minCgpa": "6.5+",
+    "batch": "2026",
+    "deadline": "2026-04-12",
+    "status": "OPEN",
+    "location": "Hyderabad",
+    "packageLpa": "4.2 LPA",
+    "applyUrl": "https://www.infosys.com/careers/"
+  },
+  {
+    "company": "TCS",
+    "role": "Digital Internship Program",
+    "type": "INTERNSHIP",
+    "branches": ["CSE", "CSD", "CSM", "AIML", "ECE"],
+    "minCgpa": "7.0+",
+    "batch": "2027",
+    "deadline": "2026-04-18",
+    "status": "OPEN",
+    "location": "Remote / Hyderabad",
+    "stipend": "25,000/month",
+    "applyUrl": "https://www.tcs.com/careers"
+  },
+  {
+    "company": "Accenture",
+    "role": "Associate Software Engineer",
+    "type": "PLACEMENT",
+    "branches": ["CSE", "CSD", "CSM", "AIML", "ECE", "EEE"],
+    "minCgpa": "6.0+",
+    "batch": "2026",
+    "deadline": "2026-04-25",
+    "status": "UPCOMING",
+    "location": "Bengaluru / Hyderabad",
+    "packageLpa": "4.5 LPA",
+    "applyUrl": "https://www.accenture.com/in-en/careers"
+  },
+  {
+    "company": "Cyient",
+    "role": "Graduate Engineer Trainee",
+    "type": "PLACEMENT",
+    "branches": ["ECE", "EEE", "MECH", "CIVIL"],
+    "minCgpa": "6.5+",
+    "batch": "2026",
+    "deadline": "2026-04-09",
+    "status": "OPEN",
+    "location": "Hyderabad",
+    "packageLpa": "3.8 LPA",
+    "applyUrl": "https://www.cyient.com/careers"
+  },
+  {
+    "company": "Deloitte",
+    "role": "Analyst Intern",
+    "type": "INTERNSHIP",
+    "branches": ["CSE", "CSD", "CSM", "AIML", "ECE", "EEE"],
+    "minCgpa": "7.0+",
+    "batch": "2027",
+    "deadline": "2026-05-02",
+    "status": "UPCOMING",
+    "location": "Hyderabad",
+    "stipend": "30,000/month",
+    "applyUrl": "https://www2.deloitte.com/in/en/careers.html"
+  },
+  {
+    "company": "L&T Technology Services",
+    "role": "Design Engineer",
+    "type": "PLACEMENT",
+    "branches": ["ECE", "EEE", "MECH", "CIVIL"],
+    "minCgpa": "6.0+",
+    "batch": "2026",
+    "deadline": "2026-03-28",
+    "status": "CLOSED",
+    "location": "Hyderabad / Chennai",
+    "packageLpa": "4.0 LPA",
+    "applyUrl": "https://ltts.com/careers"
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "schedules": [
+    {
+      "title": "II Mid Examinations - B.Tech 2nd Year",
+      "examType": "INTERNAL",
+      "year": "2ND YEAR",
+      "semester": "SEM 4",
+      "date": "2026-04-18",
+      "time": "10:00 AM - 12:00 PM",
+      "download": "/downloads/academic-calendar-2025-2026-btech-ii-iii-iv.pdf"
+    },
+    {
+      "title": "Semester End Examinations - B.Tech 3rd Year",
+      "examType": "EXTERNAL",
+      "year": "3RD YEAR",
+      "semester": "SEM 6",
+      "date": "2026-05-06",
+      "time": "2:00 PM - 5:00 PM",
+      "download": "/downloads/academic-calendar-2025-2026-btech-ii-iii-iv.pdf"
+    },
+    {
+      "title": "I Mid Examinations - B.Tech 1st Year",
+      "examType": "INTERNAL",
+      "year": "1ST YEAR",
+      "semester": "SEM 2",
+      "date": "2026-04-11",
+      "time": "9:30 AM - 11:30 AM",
+      "download": "/downloads/academic-calendar-2025-2026-btech-ii-iii-iv.pdf"
+    },
+    {
+      "title": "Semester End Examinations - Final Year",
+      "examType": "EXTERNAL",
+      "year": "4TH YEAR",
+      "semester": "SEM 8",
+      "date": "2026-04-28",
+      "time": "9:30 AM - 12:30 PM",
+      "download": "/downloads/academic-calendar-2025-2026-btech-ii-iii-iv.pdf"
+    }
+  ],
+  "calendar": [
+    {
+      "title": "Last Date for Exam Fee Payment",
+      "date": "2026-04-07",
+      "note": "Without late fee"
+    },
+    {
+      "title": "Hall Ticket Release",
+      "date": "2026-04-14",
+      "note": "Available through exam cell and portal"
+    },
+    {
+      "title": "Commencement of External Exams",
+      "date": "2026-04-28",
+      "note": "Bring ID card and hall ticket"
+    },
+    {
+      "title": "Practical Examinations Window",
+      "date": "2026-05-20",
+      "note": "Department-wise lab schedules apply"
+    }
+  ],
+  "hallTicketGuide": [
+    "Carry printed hall ticket and college ID card for every exam.",
+    "Verify name, hall ticket number, branch, and subject codes before the exam day.",
+    "Contact the exam cell immediately if any subject or spelling detail is incorrect.",
+    "Reach the exam hall at least 30 minutes before reporting time.",
+    "Keep only permitted stationery and avoid carrying smart devices."
+  ]
+}

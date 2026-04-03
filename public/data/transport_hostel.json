@@ -1,0 +1,70 @@
+{
+  "routes": [
+    {
+      "routeCode": "R-01",
+      "area": "SECUNDERABAD",
+      "boardingPoints": ["Paradise", "Patny", "Alwal"],
+      "startTime": "7:10 AM",
+      "fee": "38,000 / year",
+      "contact": "+91 90000 11001"
+    },
+    {
+      "routeCode": "R-07",
+      "area": "UPPAL",
+      "boardingPoints": ["Uppal X Roads", "Habsiguda", "Tarnaka"],
+      "startTime": "7:00 AM",
+      "fee": "40,000 / year",
+      "contact": "+91 90000 11007"
+    },
+    {
+      "routeCode": "R-12",
+      "area": "KUKATPALLY",
+      "boardingPoints": ["JNTU", "KPHB", "Moosapet"],
+      "startTime": "6:45 AM",
+      "fee": "42,000 / year",
+      "contact": "+91 90000 11012"
+    },
+    {
+      "routeCode": "R-15",
+      "area": "MIYAPUR",
+      "boardingPoints": ["Miyapur X Roads", "Bachupally", "Pragathi Nagar"],
+      "startTime": "6:40 AM",
+      "fee": "43,000 / year",
+      "contact": "+91 90000 11015"
+    },
+    {
+      "routeCode": "R-19",
+      "area": "LB NAGAR",
+      "boardingPoints": ["LB Nagar", "Dilsukhnagar", "Nagole"],
+      "startTime": "6:35 AM",
+      "fee": "44,000 / year",
+      "contact": "+91 90000 11019"
+    }
+  ],
+  "hostels": [
+    {
+      "name": "Boys Hostel - Block A",
+      "type": "Boys Hostel",
+      "fee": "95,000 / year",
+      "warden": "Mr. Ramesh",
+      "contact": "+91 90000 22001",
+      "facilities": ["Wi-Fi", "Study Hall", "Mess", "RO Water", "24/7 Security"]
+    },
+    {
+      "name": "Girls Hostel - Block B",
+      "type": "Girls Hostel",
+      "fee": "1,05,000 / year",
+      "warden": "Ms. Srilatha",
+      "contact": "+91 90000 22002",
+      "facilities": ["Wi-Fi", "Reading Room", "Mess", "Laundry", "CCTV Security"]
+    },
+    {
+      "name": "Premium Shared Hostel",
+      "type": "Shared Rooms",
+      "fee": "1,20,000 / year",
+      "warden": "Mr. Pradeep",
+      "contact": "+91 90000 22003",
+      "facilities": ["AC Rooms", "Attached Bath", "Gym Access", "Mess", "Housekeeping"]
+    }
+  ]
+}

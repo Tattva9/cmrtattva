@@ -1,0 +1,38 @@
+{
+  "info": [
+    {
+      "title": "Campus Visit Timing",
+      "detail": "Parents and visitors can meet the administration on working days between 9:30 AM and 4:30 PM."
+    },
+    {
+      "title": "Admission Visit Checklist",
+      "detail": "Carry student academic documents, ID proof, and a list of questions about admissions, fees, and hostel options."
+    },
+    {
+      "title": "Fee & Payment Help",
+      "detail": "For tuition and fee-related guidance, contact the accounts office or visit the administrative block during office hours."
+    },
+    {
+      "title": "Hostel & Transport Support",
+      "detail": "Parent guidance for hostel and transport is available through the student support desk and transport office."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can parents visit the campus before admission?",
+      "answer": "Yes. Parents can visit on working days and meet the admissions or administrative team during office hours."
+    },
+    {
+      "question": "Who should parents contact for hostel details?",
+      "answer": "Parents can contact the hostel office or student support desk for fee details, facilities, and room availability."
+    },
+    {
+      "question": "Is transport information available for parents?",
+      "answer": "Yes. Route-wise transport details, fees, and contact numbers are available in the Transport & Hostel Finder section."
+    },
+    {
+      "question": "Where can parents get fee clarification?",
+      "answer": "Fee clarification can be obtained from the accounts office, admission office, or through the enquiry form on the website."
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "id": 1,
+    "category": "Admissions",
+    "question": "What is the admission process for B.Tech?",
+    "answer": "For B.Tech admission, students must qualify in the entrance exam and complete online counseling. Submit marks memo, transfer certificate, and ID proofs at the admissions office.",
+    "tags": ["btech", "process", "counseling", "documents"]
+  },
+  {
+    "id": 2,
+    "category": "Fees",
+    "question": "What is the tuition fee for CSE first year?",
+    "answer": "The CSE first-year tuition fee is INR 95,000 per year, excluding exam and hostel fees. Fee payment can be made in two installments.",
+    "tags": ["cse", "tuition", "first-year", "fee"]
+  },
+  {
+    "id": 3,
+    "category": "Exams",
+    "question": "When will semester exams start?",
+    "answer": "Semester exams are usually scheduled in the first and third week of December for odd semester and in May for even semester. Check exam cell notice for exact dates.",
+    "tags": ["semester", "exam", "schedule", "exam-cell"]
+  },
+  {
+    "id": 4,
+    "category": "Hostel",
+    "question": "Is hostel facility available for girls?",
+    "answer": "Yes, separate and secure hostel facilities are available for girls with warden supervision, mess services, and transport support.",
+    "tags": ["girls-hostel", "warden", "mess"]
+  },
+  {
+    "id": 5,
+    "category": "Transport",
+    "question": "Does the college provide bus transport?",
+    "answer": "Yes, college buses are available across major city routes. Students can apply for transport during admission or at the transport office.",
+    "tags": ["bus", "routes", "transport-office"]
+  },
+  {
+    "id": 6,
+    "category": "Placements",
+    "question": "What is the placement support provided by college?",
+    "answer": "The placement cell provides aptitude training, mock interviews, resume workshops, and campus drives with IT and core companies.",
+    "tags": ["placement-cell", "training", "drives", "resume"]
+  },
+  {
+    "id": 7,
+    "category": "Library",
+    "question": "What are the library timings?",
+    "answer": "Library is open from 8:30 AM to 6:30 PM on weekdays and 9:00 AM to 2:00 PM on Saturdays.",
+    "tags": ["library", "timings", "hours"]
+  },
+  {
+    "id": 8,
+    "category": "Contact",
+    "question": "How can I contact the college office?",
+    "answer": "You can contact the office by email at cmrcollegeofeng@cmrcet.ac.in or call +91 8639112657 between 9:00 AM and 5:00 PM.",
+    "tags": ["contact", "phone", "email", "office-hours"]
+  },
+  {
+    "id": 9,
+    "category": "Admissions",
+    "question": "What are the eligibility criteria for B.Tech admission?",
+    "answer": "Eligibility typically includes passing 10+2 (Intermediate) with required subjects and meeting the minimum percentage as per the admission guidelines. Final eligibility depends on the current year’s notification and counseling rules.",
+    "tags": ["btech", "eligibility", "intermediate", "12th"]
+  },
+  {
+    "id": 10,
+    "category": "Admissions",
+    "question": "Which entrance exams are accepted for B.Tech admission?",
+    "answer": "B.Tech admissions are generally through the applicable state/national entrance exam process as per the current admission notification. Please check the latest admissions notice or contact the admissions office for the accepted exams for this year.",
+    "tags": ["btech", "entrance", "exam", "accepted"]
+  },
+  {
+    "id": 11,
+    "category": "Admissions",
+    "question": "What documents are required for admission?",
+    "answer": "Commonly required documents include SSC/10th memo, Intermediate/12th memo, transfer certificate (TC), study certificates, entrance rank card, allotment letter (if applicable), Aadhar ID, passport photos, and category/income certificates (if applicable). Final list may vary by category and admission type.",
+    "tags": ["documents", "tc", "aadhar", "certificates", "photos"]
+  },
+  {
+    "id": 12,
+    "category": "Admissions",
+    "question": "Is lateral entry available (B.Tech)?",
+    "answer": "Yes, B.Tech lateral entry is available. As per the listing, lateral entry is a 3-year program and eligibility is 10+2 with 45% + TSECET (as applicable). Offered lateral branches include: Mechanical, Artificial Intelligence & Machine Learning, Information Technology, Electronics & Communication, Civil, Computer Science & Engineering, CSE (Data Science), CSE (AI & ML), and Electrical & Electronics Engineering.",
+    "tags": ["lateral-entry", "tsecet", "3-years", "branches", "eligibility"]
+  },
+  {
+    "id": 13,
+    "category": "Admissions",
+    "question": "What are the admission office timings?",
+    "answer": "Admissions/office support is typically available on working days during standard office hours. For exact timings, please call +91 8639112657 or email cmrcollegeofeng@cmrcet.ac.in.",
+    "tags": ["admissions-office", "timings", "working-days"]
+  },
+  {
+    "id": 14,
+    "category": "Fees",
+    "question": "What are the fees for different branches?",
+    "answer": "Fees can vary by program/branch and may change year to year. Please contact the office at cmrcollegeofeng@cmrcet.ac.in for the latest branch-wise fee details.",
+    "tags": ["fees", "branches", "updated"]
+  },
+  {
+    "id": 15,
+    "category": "Fees",
+    "question": "What are the additional fees apart from tuition?",
+    "answer": "Apart from tuition, additional charges may include exam fee, lab fee, library fee, ID card, and other institutional fees depending on the academic year. Please confirm the exact breakup with the accounts office.",
+    "tags": ["exam-fee", "lab-fee", "library-fee", "breakup"]
+  },
+  {
+    "id": 16,
+    "category": "Fees",
+    "question": "How can I pay the fees?",
+    "answer": "Fee payment methods depend on the college’s current process (online payment / bank transfer / cash at counter). Please contact the office for the latest accepted payment modes and account details.",
+    "tags": ["payment", "online", "bank", "accounts"]
+  },
+  {
+    "id": 17,
+    "category": "Fees",
+    "question": "Is scholarship or fee reimbursement available?",
+    "answer": "Scholarship/fee reimbursement depends on eligibility and government/college rules for the academic year. Students usually need to submit required certificates and apply within deadlines. Please check with the scholarship/office desk for current eligibility and process.",
+    "tags": ["scholarship", "reimbursement", "eligibility", "deadline"]
+  },
+  {
+    "id": 18,
+    "category": "Academics",
+    "question": "What branches/programs are offered in B.Tech?",
+    "answer": "B.Tech programs listed include: Computer Science & Engineering, Electronics & Communication Engineering, Artificial Intelligence & Machine Learning, Civil Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Cyber Security, and Data Science (duration: 4 years; eligibility: 10+2).",
+    "tags": ["btech", "branches", "cse", "ece", "aiml", "civil", "eee", "mechanical", "cyber-security", "data-science"]
+  },
+  {
+    "id": 41,
+    "category": "Academics",
+    "question": "What postgraduate programs are offered (M.Tech / MBA)?",
+    "answer": "Postgraduate programs listed include MBA (2 years; eligibility: Graduation) and M.Tech specializations in Civil Engineering, Computer Science & Engineering, Electrical and Electronics Engineering, and Electronics and Communication Engineering (2 years; eligibility: Graduation).",
+    "tags": ["mtech", "mba", "pg", "postgraduate", "duration", "eligibility"]
+  },
+  {
+    "id": 42,
+    "category": "About",
+    "question": "When was CMR College of Engineering & Technology (CMRCET) established and what is it affiliated to?",
+    "answer": "As per the listing, CMRCET was founded in 2002, is accredited by AICTE and NBA, and is affiliated with JNTUH, Hyderabad.",
+    "tags": ["founded", "2002", "aicte", "nba", "jntuh", "affiliation", "accreditation"]
+  },
+  {
+    "id": 19,
+    "category": "Academics",
+    "question": "What is the academic calendar and semester schedule?",
+    "answer": "The academic calendar is released by the college/academic section and includes semester start/end dates, holidays, and exam schedules. Please refer to the latest academic calendar notice for exact dates.",
+    "tags": ["academic-calendar", "semester", "holidays", "schedule"]
+  },
+  {
+    "id": 20,
+    "category": "Academics",
+    "question": "What are the class timings?",
+    "answer": "Class timings vary by year/department and timetable. Please refer to your department timetable or contact the department office for the latest schedule.",
+    "tags": ["class-timings", "timetable", "department"]
+  },
+  {
+    "id": 21,
+    "category": "Academics",
+    "question": "What is the attendance requirement?",
+    "answer": "Attendance requirements are as per college/university regulations and may vary by program. Please refer to the student handbook/department notice for the current minimum attendance criteria.",
+    "tags": ["attendance", "rules", "minimum"]
+  },
+  {
+    "id": 22,
+    "category": "Exams",
+    "question": "How do I download/collect my hall ticket?",
+    "answer": "Hall ticket availability depends on the exam cell process for that semester. Students are usually notified via notice/portal when hall tickets are released. Please check the exam cell notice or contact your class coordinator for instructions.",
+    "tags": ["hall-ticket", "exam-cell", "portal"]
+  },
+  {
+    "id": 23,
+    "category": "Exams",
+    "question": "How can I apply for revaluation/recounting?",
+    "answer": "Revaluation/recounting is handled by the exam cell as per the announced schedule. Students typically submit an application and fee within the deadline after results are declared. Please check the exam cell notice for dates and procedure.",
+    "tags": ["revaluation", "recounting", "results", "deadline"]
+  },
+  {
+    "id": 24,
+    "category": "Results",
+    "question": "Where can I check semester results?",
+    "answer": "Results are usually published through the official exam cell/college communication. Please check the latest exam cell notice or your department notice board for the official link and date.",
+    "tags": ["results", "semester", "exam-cell"]
+  },
+  {
+    "id": 25,
+    "category": "Results",
+    "question": "How can I apply for transcripts/bonafide certificates?",
+    "answer": "Certificate requests (transcript/bonafide) are generally submitted to the college office/administration with required details and processing fee (if applicable). Please contact the office for the current form, documents, and processing timeline.",
+    "tags": ["transcript", "bonafide", "certificate", "office"]
+  },
+  {
+    "id": 26,
+    "category": "Hostel",
+    "question": "What is the hostel fee and what does it include?",
+    "answer": "Hostel fees and inclusions (room, mess, amenities) can change by academic year and room type. Please contact the hostel office/college office for the latest fee details and availability.",
+    "tags": ["hostel-fee", "mess", "room-type", "availability"]
+  },
+  {
+    "id": 27,
+    "category": "Hostel",
+    "question": "What are hostel rules and in/out timings?",
+    "answer": "Hostel rules and timings are set by the hostel administration for safety and discipline. Please refer to the hostel handbook/warden instructions for the current rules.",
+    "tags": ["hostel-rules", "timings", "warden"]
+  },
+  {
+    "id": 28,
+    "category": "Transport",
+    "question": "What are the bus routes and timings?",
+    "answer": "Bus routes and timings vary by semester and demand. Students can get the latest route list from the transport office during admission or at the start of the semester.",
+    "tags": ["bus-routes", "timings", "stops"]
+  },
+  {
+    "id": 29,
+    "category": "Transport",
+    "question": "How do I apply for transport and pay the transport fee?",
+    "answer": "Transport enrollment is typically done through the transport office. Students submit details (route/stop) and pay the transport fee as per the current instructions. Please contact the transport office for the latest process.",
+    "tags": ["apply", "transport-fee", "route"]
+  },
+  {
+    "id": 30,
+    "category": "Placements",
+    "question": "What is the placement eligibility criteria?",
+    "answer": "Placement eligibility is decided by the placement cell and may include attendance, academic performance, and company-specific criteria. Please check placement cell notices for current eligibility rules.",
+    "tags": ["placement", "eligibility", "criteria", "companies"]
+  },
+  {
+    "id": 31,
+    "category": "Placements",
+    "question": "How can I register for placements and training?",
+    "answer": "Students usually register through placement cell instructions (forms/portal) and attend training sessions. Please follow placement cell announcements for registration steps and training schedule.",
+    "tags": ["register", "placement-cell", "training", "schedule"]
+  },
+  {
+    "id": 32,
+    "category": "Facilities",
+    "question": "What facilities are available on campus?",
+    "answer": "Facilities listed include: computer labs, playground/sports outlet, gym/sports complex, medical facilities, canteen/cafeteria, laboratories, library, auditorium, and hostel.",
+    "tags": ["facilities", "computer-labs", "sports", "gym", "medical", "canteen", "laboratory", "library", "auditorium", "hostel"]
+  },
+  {
+    "id": 33,
+    "category": "Facilities",
+    "question": "Is Wi-Fi available on campus?",
+    "answer": "Campus Wi‑Fi availability depends on the college network policy and access rules. Students may need credentials or may have access in specific areas. Please contact the IT support/office for current Wi‑Fi access details.",
+    "tags": ["wifi", "internet", "it-support", "network"]
+  },
+  {
+    "id": 34,
+    "category": "Facilities",
+    "question": "Is there a cafeteria/canteen on campus?",
+    "answer": "Yes, a cafeteria/canteen is typically available on campus. Timings and menu may vary by day/semester.",
+    "tags": ["canteen", "cafeteria", "food"]
+  },
+  {
+    "id": 35,
+    "category": "Student Services",
+    "question": "How can I report a grievance or complaint?",
+    "answer": "Grievances are generally handled through the college grievance cell/administration. Please contact the office for the current grievance process and the appropriate point of contact.",
+    "tags": ["grievance", "complaint", "support"]
+  },
+  {
+    "id": 36,
+    "category": "Student Services",
+    "question": "Is there an anti-ragging policy and whom to contact?",
+    "answer": "Yes, the college follows anti-ragging guidelines. For emergencies or concerns, contact the college office or the designated anti-ragging committee members as per the latest notice.",
+    "tags": ["anti-ragging", "policy", "safety"]
+  },
+  {
+    "id": 37,
+    "category": "Student Services",
+    "question": "Are there clubs, events, or student activities?",
+    "answer": "Yes, student clubs and events may be conducted throughout the year (technical, cultural, sports). For current activities and registrations, check the latest announcements from the student activity cell/department.",
+    "tags": ["clubs", "events", "activities", "sports", "cultural"]
+  },
+  {
+    "id": 38,
+    "category": "Library",
+    "question": "How can I get a library membership and borrow books?",
+    "answer": "Library membership and borrowing rules are managed by the library. Students usually use their ID card/library card and follow borrowing limits and due dates. Please check with the library desk for current rules.",
+    "tags": ["membership", "borrow", "books", "id-card"]
+  },
+  {
+    "id": 39,
+    "category": "Contact",
+    "question": "What is the full address of the college?",
+    "answer": "Address listed: Kandlakoya (v), Medchal Road, Hyderabad, Telangana, India. For directions, use the map button on the website.",
+    "tags": ["address", "location", "directions", "hyderabad", "medchal", "kandlakoya", "medchal-road"]
+  },
+  {
+    "id": 43,
+    "category": "Contact",
+    "question": "What is the official website of CMRCET?",
+    "answer": "Official website listed: https://cmrcet.ac.in/",
+    "tags": ["website", "official-site", "cmrcet"]
+  },
+  {
+    "id": 44,
+    "category": "Contact",
+    "question": "What are official email and phone contacts?",
+    "answer": "Primary office contact: cmrcollegeofeng@cmrcet.ac.in | +91 8639112657. Also listed: principal@cmrcet.ac.in and contact number 9248727209.",
+    "tags": ["email", "phone", "principal", "contact"]
+  },
+  {
+    "id": 40,
+    "category": "Contact",
+    "question": "How do I reach the campus from the city?",
+    "answer": "You can reach the campus using college transport (if enrolled) or by local transport/taxi based on your location. For the best route, use Google Maps and search for the college location.",
+    "tags": ["reach", "route", "maps", "transport"]
+  }
+]

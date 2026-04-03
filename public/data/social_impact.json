@@ -1,0 +1,48 @@
+{
+  "units": [
+    {
+      "name": "NSS Unit",
+      "coordinator": "Dr. R. Lakshmi",
+      "focus": "Community service and rural outreach",
+      "summary": "Organizes health camps, awareness drives, cleanliness programs, and village engagement."
+    },
+    {
+      "name": "NCC Wing",
+      "coordinator": "Mr. Mahesh Kumar",
+      "focus": "Discipline, leadership, and service",
+      "summary": "Supports camps, parade preparation, leadership activities, and national service opportunities."
+    },
+    {
+      "name": "Social Outreach Cell",
+      "coordinator": "Ms. Lakshmi Priya",
+      "focus": "Volunteer action and awareness campaigns",
+      "summary": "Coordinates donation drives, digital literacy sessions, and impact-based campus initiatives."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Blood Donation Camp",
+      "unit": "NSS Unit",
+      "date": "2026-04-16",
+      "highlight": "Student volunteers partnered with a local hospital to conduct a campus donation drive."
+    },
+    {
+      "title": "Combined Annual Training Camp Prep",
+      "unit": "NCC Wing",
+      "date": "2026-04-20",
+      "highlight": "Cadets begin fitness and drill preparation sessions for the upcoming camp cycle."
+    },
+    {
+      "title": "Digital Literacy Outreach",
+      "unit": "Social Outreach Cell",
+      "date": "2026-04-24",
+      "highlight": "Student team visits nearby communities to teach safe digital access and online services."
+    },
+    {
+      "title": "Campus Cleanliness & Plantation Drive",
+      "unit": "NSS Unit",
+      "date": "2026-04-29",
+      "highlight": "Joint eco-drive focused on sustainability, waste awareness, and green campus participation."
+    }
+  ]
+}

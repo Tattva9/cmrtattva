@@ -1,0 +1,8 @@
+[
+  { "title": "Library", "desc": "Reading spaces, digital resources, and study support.", "icon": "📚" },
+  { "title": "Computer Labs", "desc": "Modern systems for programming and project work.", "icon": "💻" },
+  { "title": "Auditorium", "desc": "Events, seminars, and cultural programs.", "icon": "🎤" },
+  { "title": "Sports", "desc": "Outdoor games and student fitness activities.", "icon": "🏟️" },
+  { "title": "Smart Classrooms", "desc": "Tech-enabled teaching and learning experience.", "icon": "🧠" },
+  { "title": "Cafeteria", "desc": "Student-friendly food and hangout space.", "icon": "☕" }
+]

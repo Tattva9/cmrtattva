@@ -1,0 +1,58 @@
+{
+  "clubs": [
+    {
+      "name": "CodeForge Club",
+      "category": "TECHNICAL",
+      "studentLead": "Sai Teja",
+      "facultyInCharge": "Dr. S. Anuradha",
+      "summary": "Coding contests, hackathons, and full-stack build sessions for developers."
+    },
+    {
+      "name": "Rhythm Cultural Club",
+      "category": "CULTURAL",
+      "studentLead": "Navya Sri",
+      "facultyInCharge": "Ms. Lakshmi Priya",
+      "summary": "Dance, music, stage performance, and cultural fest coordination."
+    },
+    {
+      "name": "Champions Sports Circle",
+      "category": "SPORTS",
+      "studentLead": "Arjun Reddy",
+      "facultyInCharge": "Mr. Mahesh Kumar",
+      "summary": "Cricket, badminton, athletics, and inter-college tournament preparation."
+    },
+    {
+      "name": "Serve Together Forum",
+      "category": "COMMUNITY",
+      "studentLead": "Madhavi",
+      "facultyInCharge": "Dr. R. Lakshmi",
+      "summary": "Volunteer drives, outreach programs, and social impact campaigns."
+    }
+  ],
+  "activities": [
+    {
+      "title": "24-Hour Campus Hack Sprint",
+      "club": "CodeForge Club",
+      "date": "2026-04-12",
+      "highlight": "Team-based prototyping challenge focused on smart campus ideas."
+    },
+    {
+      "title": "Spring Cultural Night Auditions",
+      "club": "Rhythm Cultural Club",
+      "date": "2026-04-18",
+      "highlight": "Open auditions for dance, music, and hosting teams."
+    },
+    {
+      "title": "Inter-College Badminton Trials",
+      "club": "Champions Sports Circle",
+      "date": "2026-04-22",
+      "highlight": "Selection trials for university-level sports representation."
+    },
+    {
+      "title": "Village Tech Awareness Drive",
+      "club": "Serve Together Forum",
+      "date": "2026-04-25",
+      "highlight": "Student volunteers lead digital literacy and awareness sessions."
+    }
+  ]
+}

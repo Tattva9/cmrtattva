@@ -1,0 +1,47 @@
+[
+  {
+    "hallTicket": "24H51A05H9",
+    "studentName": "Venkey Vangara",
+    "semester": "B.Tech III-I",
+    "cgpa": "8.42",
+    "status": "PASS",
+    "publishedAt": "2026-03-20",
+    "subjects": [
+      { "code": "CS501", "grade": "A" },
+      { "code": "CS502", "grade": "A+" },
+      { "code": "CS503", "grade": "B+" },
+      { "code": "CS504", "grade": "A" },
+      { "code": "CS505", "grade": "A+" }
+    ]
+  },
+  {
+    "hallTicket": "23H51A0501",
+    "studentName": "Ananya Reddy",
+    "semester": "B.Tech III-I",
+    "cgpa": "9.01",
+    "status": "PASS",
+    "publishedAt": "2026-03-20",
+    "subjects": [
+      { "code": "CS501", "grade": "A+" },
+      { "code": "CS502", "grade": "A+" },
+      { "code": "CS503", "grade": "A" },
+      { "code": "CS504", "grade": "A+" },
+      { "code": "CS505", "grade": "A" }
+    ]
+  },
+  {
+    "hallTicket": "23H51A0517",
+    "studentName": "Rahul Kumar",
+    "semester": "B.Tech III-I",
+    "cgpa": "7.86",
+    "status": "PASS",
+    "publishedAt": "2026-03-20",
+    "subjects": [
+      { "code": "CS501", "grade": "B+" },
+      { "code": "CS502", "grade": "B" },
+      { "code": "CS503", "grade": "A" },
+      { "code": "CS504", "grade": "B+" },
+      { "code": "CS505", "grade": "A" }
+    ]
+  }
+]

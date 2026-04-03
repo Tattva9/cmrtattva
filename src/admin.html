@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMR CET Admin</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; background: #0f1624; color: #e6edf7; }
+      header { padding: 16px 18px; border-bottom: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.04); position: sticky; top: 0; }
+      main { max-width: 1100px; margin: 0 auto; padding: 18px; display: grid; gap: 14px; }
+      .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 14px; }
+      h1 { margin: 0; font-size: 18px; }
+      h2 { margin: 0 0 10px; font-size: 14px; letter-spacing: 0.02em; text-transform: uppercase; color: #cdd7f6; }
+      h3 { margin: 0; font-size: 13px; color: #dfe7ff; }
+      textarea { width: 100%; min-height: 240px; resize: vertical; border-radius: 12px; border: 1px solid rgba(255,255,255,0.18); background: rgba(2,6,23,0.65); color: #e6edf7; padding: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 12px; }
+      button { border: 0; border-radius: 12px; padding: 10px 12px; font-weight: 800; cursor: pointer; background: linear-gradient(120deg,#6a8eff,#5b62f5); color:#fff; }
+      button.secondary { background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.16); }
+      .actions { display: flex; gap: 10px; align-items: center; margin-top: 10px; }
+      .status { font-size: 12px; color: #b7c3e8; }
+      pre { margin: 0; white-space: pre-wrap; word-break: break-word; background: rgba(2,6,23,0.65); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 12px; min-height: 240px; }
+      .subgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+      .stat { background: rgba(2,6,23,0.55); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 14px; }
+      .stat .value { font-size: 28px; font-weight: 900; color: #ffffff; margin-top: 8px; }
+      .muted { color: #aab7da; font-size: 12px; }
+      .panel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+      .mini-card { background: rgba(2,6,23,0.5); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 14px; }
+      .rank-list { display: grid; gap: 10px; margin-top: 10px; }
+      .rank-item { display: grid; gap: 6px; }
+      .rank-head { display: flex; justify-content: space-between; gap: 12px; align-items: center; font-size: 13px; }
+      .rank-head strong { color: #f8fbff; font-size: 13px; }
+      .rank-head span { color: #bfd0ff; font-weight: 800; }
+      .bar { height: 8px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; }
+      .bar > i { display: block; height: 100%; width: 0%; border-radius: inherit; background: linear-gradient(120deg,#75a2ff,#5d6bff); }
+      .empty { min-height: 88px; display: grid; place-items: center; color: #aab7da; font-size: 13px; border: 1px dashed rgba(255,255,255,0.12); border-radius: 12px; }
+      .toolbar { display: flex; justify-content: space-between; gap: 12px; align-items: center; margin-bottom: 12px; }
+      .toolbar select { border-radius: 10px; border: 1px solid rgba(255,255,255,0.16); background: rgba(2,6,23,0.7); color: #e6edf7; padding: 8px 10px; }
+      .chart-list { display: grid; gap: 10px; margin-top: 10px; }
+      @media (max-width: 960px) { .row { grid-template-columns: 1fr; } }
+      @media (max-width: 960px) { .subgrid, .panel-grid { grid-template-columns: 1fr 1fr; } }
+      @media (max-width: 640px) { .subgrid, .panel-grid { grid-template-columns: 1fr; } .toolbar { flex-direction: column; align-items: stretch; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CMR CET Admin Dashboard</h1>
+    </header>
+    <main>
+      <div class="row">
+        <section class="card">
+          <h2>Notices</h2>
+          <textarea id="noticesBox" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="saveNotices">Save</button>
+            <button id="reloadNotices" class="secondary">Reload</button>
+            <span class="status" id="noticesStatus"></span>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Downloads</h2>
+          <textarea id="downloadsBox" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="saveDownloads">Save</button>
+            <button id="reloadDownloads" class="secondary">Reload</button>
+            <span class="status" id="downloadsStatus"></span>
+          </div>
+          <div class="actions">
+            <input id="pdfFile" type="file" accept="application/pdf" />
+            <button id="uploadPdf" class="secondary">Upload PDF</button>
+            <span class="status" id="pdfStatus"></span>
+          </div>
+        </section>
+      </div>
+
+      <div class="row">
+        <section class="card">
+          <h2>Social Links</h2>
+          <textarea id="socialBox" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="saveSocial">Save</button>
+            <button id="reloadSocial" class="secondary">Reload</button>
+            <span class="status" id="socialStatus"></span>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Recruiters</h2>
+          <textarea id="recruitersBox" spellcheck="false"></textarea>
+          <div class="actions">
+            <button id="saveRecruiters">Save</button>
+            <button id="reloadRecruiters" class="secondary">Reload</button>
+            <span class="status" id="recruitersStatus"></span>
+          </div>
+          <div class="actions">
+            <input id="logoFile" type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" />
+            <button id="uploadLogo" class="secondary">Upload Logo</button>
+            <span class="status" id="logoStatus"></span>
+          </div>
+        </section>
+      </div>
+
+      <div class="row">
+        <section class="card">
+          <h2>Contact Submissions (latest)</h2>
+          <pre id="contactView"></pre>
+          <div class="actions">
+            <button id="reloadContact" class="secondary">Reload</button>
+            <span class="status" id="contactStatus"></span>
+          </div>
+        </section>
+        <section class="card">
+          <h2>Tips</h2>
+          <pre>Logos folder: public/logos/
+Recruiters JSON: public/data/recruiters.json
+Downloads folder: public/downloads/</pre>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="toolbar">
+          <div>
+            <h2>Analytics Panel</h2>
+            <div class="muted">Usage trends, top sections, and top student questions.</div>
+          </div>
+          <div class="actions" style="margin-top:0">
+            <select id="analyticsDays">
+              <option value="7">Last 7 days</option>
+              <option value="14">Last 14 days</option>
+              <option value="30">Last 30 days</option>
+            </select>
+            <button id="reloadAnalyticsSummary" class="secondary">Refresh Summary</button>
+            <span class="status" id="analyticsSummaryStatus"></span>
+          </div>
+        </div>
+
+        <div id="analyticsSummaryCards" class="subgrid"></div>
+
+        <div class="panel-grid">
+          <section class="mini-card">
+            <h3>Top Events</h3>
+            <div id="analyticsTopEvents" class="rank-list"></div>
+          </section>
+          <section class="mini-card">
+            <h3>Top Sections</h3>
+            <div id="analyticsTopPaths" class="rank-list"></div>
+          </section>
+          <section class="mini-card">
+            <h3>Daily Traffic</h3>
+            <div id="analyticsTraffic" class="chart-list"></div>
+          </section>
+          <section class="mini-card">
+            <h3>Top Student Questions</h3>
+            <div id="analyticsQuestions" class="rank-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Analytics Log (latest)</h2>
+        <pre id="analyticsView"></pre>
+        <div class="actions">
+          <button id="reloadAnalytics" class="secondary">Reload</button>
+          <span class="status" id="analyticsStatus"></span>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      async function api(path, options) {
+        const res = await fetch(path, options);
+        const text = await res.text();
+        let json = null;
+        try { json = JSON.parse(text); } catch {}
+        if (!res.ok) throw new Error(json?.error || text || "Request failed");
+        return json ?? text;
+      }
+
+      function pretty(value) {
+        try { return JSON.stringify(value, null, 2); } catch { return String(value || ""); }
+      }
+
+      async function loadAll() {
+        await Promise.all([loadNotices(), loadDownloads(), loadSocial(), loadRecruiters(), loadContact(), loadAnalytics(), loadAnalyticsSummary()]);
+      }
+
+      async function loadNotices() {
+        const data = await api("/api/admin/notices");
+        document.getElementById("noticesBox").value = pretty(data);
+      }
+      async function saveNotices() {
+        const value = JSON.parse(document.getElementById("noticesBox").value || "[]");
+        await api("/api/admin/notices", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(value) });
+      }
+
+      async function loadDownloads() {
+        const data = await api("/api/admin/downloads");
+        document.getElementById("downloadsBox").value = pretty(data);
+      }
+      async function saveDownloads() {
+        const value = JSON.parse(document.getElementById("downloadsBox").value || "[]");
+        await api("/api/admin/downloads", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(value) });
+      }
+
+      async function loadSocial() {
+        const data = await api("/api/admin/social");
+        document.getElementById("socialBox").value = pretty(data);
+      }
+      async function saveSocial() {
+        const value = JSON.parse(document.getElementById("socialBox").value || "{}");
+        await api("/api/admin/social", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(value) });
+      }
+
+      async function loadRecruiters() {
+        const data = await api("/api/admin/recruiters");
+        document.getElementById("recruitersBox").value = pretty(data);
+      }
+      async function saveRecruiters() {
+        const value = JSON.parse(document.getElementById("recruitersBox").value || "[]");
+        await api("/api/admin/recruiters", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(value) });
+      }
+
+      async function uploadFile(endpoint, fileInputId) {
+        const input = document.getElementById(fileInputId);
+        const file = input && input.files && input.files[0];
+        if (!file) throw new Error("Choose a file first");
+        const fd = new FormData();
+        fd.append("file", file);
+        const res = await fetch(endpoint, { method: "POST", body: fd });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data?.error || "Upload failed");
+        return data;
+      }
+
+      async function loadContact() {
+        const data = await api("/api/admin/contact?limit=80");
+        document.getElementById("contactView").textContent = pretty(data);
+      }
+
+      async function loadAnalytics() {
+        const data = await api("/api/admin/analytics?limit=160");
+        document.getElementById("analyticsView").textContent = pretty(data);
+      }
+
+      function renderSummaryCards(summary) {
+        const host = document.getElementById("analyticsSummaryCards");
+        const totals = summary?.totals || {};
+        const cards = [
+          { label: "Tracked Events", value: totals.events || 0, hint: `Last ${summary?.rangeDays || 7} days` },
+          { label: "Visited Sections", value: totals.pages || 0, hint: "Unique page anchors and routes" },
+          { label: "Chat Threads", value: totals.chatThreads || 0, hint: "Saved student conversations" },
+          { label: "Student Users", value: totals.studentUsers || 0, hint: "Distinct active chat users" },
+        ];
+        host.innerHTML = cards.map((card) => `
+          <article class="stat">
+            <div class="muted">${card.label}</div>
+            <div class="value">${card.value}</div>
+            <div class="muted">${card.hint}</div>
+          </article>
+        `).join("");
+      }
+
+      function escapeHtml(value) {
+        return String(value || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/\"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function renderRankList(targetId, items, emptyText) {
+        const host = document.getElementById(targetId);
+        if (!host) return;
+        if (!Array.isArray(items) || !items.length) {
+          host.innerHTML = `<div class="empty">${escapeHtml(emptyText)}</div>`;
+          return;
+        }
+
+        const max = Math.max(...items.map((item) => Number(item?.count || 0)), 1);
+        host.innerHTML = items.map((item) => {
+          const label = escapeHtml(item?.label || item?.text || "Item");
+          const count = Number(item?.count || 0);
+          const width = Math.max(8, Math.round((count / max) * 100));
+          return `
+            <div class="rank-item">
+              <div class="rank-head">
+                <strong>${label}</strong>
+                <span>${count}</span>
+              </div>
+              <div class="bar"><i style="width:${width}%"></i></div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      function renderTraffic(items) {
+        const host = document.getElementById("analyticsTraffic");
+        if (!host) return;
+        if (!Array.isArray(items) || !items.length) {
+          host.innerHTML = `<div class="empty">No traffic data yet.</div>`;
+          return;
+        }
+
+        const max = Math.max(...items.map((item) => Number(item?.count || 0)), 1);
+        host.innerHTML = items.map((item) => {
+          const day = escapeHtml(item?.day || "");
+          const count = Number(item?.count || 0);
+          const width = Math.max(8, Math.round((count / max) * 100));
+          return `
+            <div class="rank-item">
+              <div class="rank-head">
+                <strong>${day}</strong>
+                <span>${count}</span>
+              </div>
+              <div class="bar"><i style="width:${width}%"></i></div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      async function loadAnalyticsSummary() {
+        const days = Number(document.getElementById("analyticsDays")?.value || 7);
+        const data = await api(`/api/admin/analytics/summary?days=${encodeURIComponent(days)}`);
+        renderSummaryCards(data);
+        renderRankList("analyticsTopEvents", data?.topEvents, "No event analytics yet.");
+        renderRankList("analyticsTopPaths", data?.topPaths, "No section visits recorded yet.");
+        renderTraffic(data?.dailyTraffic);
+        renderRankList("analyticsQuestions", data?.topQuestions, "No repeated student questions yet.");
+      }
+
+      function bind(id, fn, statusId) {
+        document.getElementById(id).addEventListener("click", async () => {
+          const el = document.getElementById(statusId);
+          el.textContent = "Working...";
+          try {
+            await fn();
+            el.textContent = "Done";
+          } catch (e) {
+            el.textContent = e.message || String(e);
+          }
+          setTimeout(() => (el.textContent = ""), 2500);
+        });
+      }
+
+      bind("reloadNotices", loadNotices, "noticesStatus");
+      bind("saveNotices", saveNotices, "noticesStatus");
+      bind("reloadDownloads", loadDownloads, "downloadsStatus");
+      bind("saveDownloads", saveDownloads, "downloadsStatus");
+      bind("reloadSocial", loadSocial, "socialStatus");
+      bind("saveSocial", saveSocial, "socialStatus");
+      bind("reloadRecruiters", loadRecruiters, "recruitersStatus");
+      bind("saveRecruiters", saveRecruiters, "recruitersStatus");
+      bind("reloadContact", loadContact, "contactStatus");
+      bind("reloadAnalytics", loadAnalytics, "analyticsStatus");
+      bind("reloadAnalyticsSummary", loadAnalyticsSummary, "analyticsSummaryStatus");
+
+      document.getElementById("analyticsDays").addEventListener("change", () => {
+        const el = document.getElementById("analyticsSummaryStatus");
+        el.textContent = "Loading...";
+        loadAnalyticsSummary()
+          .then(() => { el.textContent = "Done"; })
+          .catch((e) => { el.textContent = e.message || String(e); })
+          .finally(() => setTimeout(() => (el.textContent = ""), 2500));
+      });
+
+      bind("uploadPdf", async () => {
+        const data = await uploadFile("/api/admin/upload/pdf", "pdfFile");
+        document.getElementById("pdfStatus").textContent = `Uploaded: ${data.file}`;
+      }, "pdfStatus");
+
+      bind("uploadLogo", async () => {
+        const data = await uploadFile("/api/admin/upload/logo", "logoFile");
+        document.getElementById("logoStatus").textContent = `Uploaded: ${data.file}`;
+      }, "logoStatus");
+
+      loadAll().catch((e) => {
+        alert(e.message || String(e));
+      });
+    </script>
+  </body>
+</html>

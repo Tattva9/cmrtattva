@@ -1,0 +1,54 @@
+{
+  "labs": [
+    {
+      "name": "AI & Data Intelligence Lab",
+      "department": "AIML",
+      "focus": "Deep learning, computer vision, and predictive analytics research.",
+      "equipment": ["GPU Workstations", "Vision Datasets", "ML Toolkits"]
+    },
+    {
+      "name": "Cloud & Cyber Security Center",
+      "department": "CSE",
+      "focus": "Cloud-native systems, network security, and ethical hacking practice.",
+      "equipment": ["Virtual Labs", "Security Sandbox", "Cloud Clusters"]
+    },
+    {
+      "name": "Embedded Systems Research Lab",
+      "department": "ECE",
+      "focus": "IoT prototyping, VLSI experimentation, and embedded controller design.",
+      "equipment": ["FPGA Kits", "IoT Boards", "Signal Analysis Tools"]
+    },
+    {
+      "name": "Smart Manufacturing Lab",
+      "department": "MECH",
+      "focus": "Automation, CAD/CAM workflows, and prototype fabrication.",
+      "equipment": ["CNC Simulator", "3D Printers", "Design Stations"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Campus Energy Optimization System",
+      "department": "EEE",
+      "type": "Research Project",
+      "highlight": "Student team built a monitoring model to reduce peak power consumption across labs."
+    },
+    {
+      "title": "VisionAssist Navigation Prototype",
+      "department": "AIML",
+      "type": "Innovation Prototype",
+      "highlight": "AI-powered wearable prototype supporting indoor navigation for visually impaired users."
+    },
+    {
+      "title": "AgriSense Soil Analytics Platform",
+      "department": "CSD",
+      "type": "Startup Idea",
+      "highlight": "Cross-disciplinary startup concept for real-time soil health classification and crop advice."
+    },
+    {
+      "title": "Autonomous Attendance Scanner",
+      "department": "ECE",
+      "type": "Patent-Oriented Project",
+      "highlight": "Prototype combines QR scanning and occupancy validation for smarter classroom tracking."
+    }
+  ]
+}

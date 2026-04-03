@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "id": "greeting",
+      "patterns": ["hi", "hello", "hey", "hii", "hai", "good morning", "good afternoon", "good evening"],
+      "responses": [
+        "Hi! Welcome to the college assistant. How can I help you today?",
+        "Hello! I’m your college assistant. What would you like to know?",
+        "Hey! I’m here to help with admissions, courses, fees, facilities, and more. What can I do for you?"
+      ]
+    },
+    {
+      "id": "thanks",
+      "patterns": ["thanks", "thank you", "thx", "ty", "thankyou"],
+      "responses": [
+        "You're welcome! What else can I help you with?",
+        "Happy to help! Do you have any other questions?"
+      ]
+    },
+    {
+      "id": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "see ya", "later"],
+      "responses": [
+        "Bye! Have a great day. If you need anything else, I’m here.",
+        "Goodbye! Feel free to come back anytime with more questions."
+      ]
+    },
+    {
+      "id": "who_are_you",
+      "patterns": ["who are you", "what are you", "tell me about you", "your name"],
+      "responses": [
+        "Hi! I’m the college AI assistant, here to help you with college-related questions. What would you like to know?"
+      ]
+    },
+    {
+      "id": "capabilities",
+      "patterns": ["what can you do", "help", "how can you help", "features"],
+      "responses": [
+        "Hi! I can help with admissions, courses, departments, facilities, contact details, and general college information. What are you looking for?"
+      ]
+    }
+  ]
+}
+

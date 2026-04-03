@@ -1,0 +1,57 @@
+[
+  {
+    "title": "CMR CET Merit Scholarship",
+    "category": "MERIT",
+    "year": "ALL YEARS",
+    "type": "SCHOLARSHIP",
+    "deadline": "2026-05-15",
+    "amount": "Up to 40% tuition waiver",
+    "eligibility": "Above 8.5 CGPA with no active backlogs",
+    "documents": ["Previous semester marks memo", "Bonafide certificate", "Aadhaar card", "Bank passbook copy"],
+    "link": "https://cmrcet.ac.in/"
+  },
+  {
+    "title": "TS E-Pass Fee Reimbursement",
+    "category": "REIMBURSEMENT",
+    "year": "ALL YEARS",
+    "type": "REIMBURSEMENT",
+    "deadline": "2026-06-10",
+    "amount": "As per state reimbursement norms",
+    "eligibility": "Eligible Telangana students under government income criteria",
+    "documents": ["Income certificate", "Caste certificate", "Aadhaar card", "SSC memo", "Bank account details"],
+    "link": "https://telanganaepass.cgg.gov.in/"
+  },
+  {
+    "title": "AICTE Pragati Scholarship",
+    "category": "GOVERNMENT",
+    "year": "1ST YEAR",
+    "type": "SCHOLARSHIP",
+    "deadline": "2026-07-05",
+    "amount": "50,000 per year",
+    "eligibility": "Eligible girl students admitted through approved process",
+    "documents": ["Admission letter", "Family income certificate", "Aadhaar card", "Bank passbook", "Passport photo"],
+    "link": "https://www.aicte-india.org/"
+  },
+  {
+    "title": "Minority Welfare Post-Matric Support",
+    "category": "MINORITY",
+    "year": "ALL YEARS",
+    "type": "FEE ASSISTANCE",
+    "deadline": "2026-06-28",
+    "amount": "Tuition + maintenance support",
+    "eligibility": "Eligible minority students as per scheme norms",
+    "documents": ["Minority certificate", "Income certificate", "Bonafide certificate", "Bank account details"],
+    "link": "https://scholarships.gov.in/"
+  },
+  {
+    "title": "First Graduate Tuition Support",
+    "category": "GOVERNMENT",
+    "year": "1ST YEAR",
+    "type": "FEE ASSISTANCE",
+    "deadline": "2026-05-30",
+    "amount": "Partial tuition support",
+    "eligibility": "First-generation graduate students with valid supporting proof",
+    "documents": ["Parent education declaration", "Admission receipt", "Aadhaar card", "Income proof"],
+    "link": "https://scholarships.gov.in/"
+  }
+]
